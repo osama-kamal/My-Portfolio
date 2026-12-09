@@ -29,7 +29,15 @@ const Projects = () => {
           {data.projects.map((project, index) => (
             <div key={project.id} className="pf-card project-item" data-aos="fade-up" data-aos-delay={(index % 3) * 120}>
               <div className="pf-card-img">
-                <img src={project.image} alt={project.title} loading="lazy" />
+                {project.image ? (
+                  <img src={project.image} alt={project.title} loading="lazy" />
+                ) : (
+                  <div className="pf-card-img-empty">
+                    <i className="fas fa-diagram-project"></i>
+                    <span>{project.shortTitle}</span>
+                    {project.status && <small>{project.status}</small>}
+                  </div>
+                )}
                 <div className="pf-card-hover">
                   <a onClick={() => handleProjectDetails(project)} className="pf-hover-btn primary" style={{cursor:'pointer'}}>
                     <i className="fas fa-eye"></i> {language === 'en' ? 'View Details' : 'عرض التفاصيل'}
