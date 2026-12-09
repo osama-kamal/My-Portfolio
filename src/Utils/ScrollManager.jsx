@@ -81,18 +81,22 @@ export default function ScrollManager() {
       window.addEventListener('wheel', cancel, { passive: true, once: true });
       window.addEventListener('keydown', cancel, { once: true });
 
-      const attempts = [0, 80, 200, 400, 700, 1100, 1600, 2200, 3000];
-      const timers = attempts.map((delay, index) => setTimeout(() => {
-        if (cancelled) return;
-        window.scrollTo(0, target);
-        if (index === attempts.length - 1) restoring.current = false;
-      }, delay));
-
       // late-loading images keep growing the page; re-apply while that happens
       const observer = typeof ResizeObserver === 'function'
         ? new ResizeObserver(() => { if (!cancelled) window.scrollTo(0, target); })
         : null;
       if (observer) observer.observe(document.body);
+
+      const attempts = [0, 80, 200, 400, 700, 1100, 1600, 2200, 3000];
+      const timers = attempts.map((delay, index) => setTimeout(() => {
+        if (cancelled) return;
+        window.scrollTo(0, target);
+        if (index === attempts.length - 1) {
+          restoring.current = false;
+          // stop watching once the page has settled, or the next scroll gets pulled back
+          if (observer) observer.disconnect();
+        }
+      }, delay));
 
       return () => {
         cancelled = true;
