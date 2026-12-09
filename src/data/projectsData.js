@@ -18,6 +18,12 @@ import platformStudents from '../assets/platform-students.jpg';
 import platformPayments from '../assets/platform-payments.jpg';
 import fahemLanding      from '../assets/fahem-landing.jpg';
 import fahemSignIn       from '../assets/fahem-signin.jpg';
+import fahemSignupPicker from '../assets/fahem-signup-picker.jpg';
+import fahemSignupStudent from '../assets/fahem-signup-student.jpg';
+import fahemSignupTeacher from '../assets/fahem-signup-teacher.jpg';
+import fahemSignupParent from '../assets/fahem-signup-parent.jpg';
+import fahemForgot       from '../assets/fahem-forgot.jpg';
+import fahemVerify       from '../assets/fahem-verify.jpg';
 
 // ─── Card-level thumbnail map ─────────────────────────
 export const projectThumbnails = {
@@ -168,7 +174,16 @@ const projectsData = {
           "The frontend carries unit and end-to-end tests (Vitest and Playwright) and its own Docker image.",
         ],
         tech     : ["NestJS", "TypeScript", "Prisma", "Postgres", "Redis", "BullMQ", "MinIO", "Docker", "pnpm"],
-        images   : [fahemLanding, fahemSignIn],
+        images   : [
+          fahemLanding,
+          fahemSignIn,
+          fahemSignupPicker,
+          fahemSignupStudent,
+          fahemSignupTeacher,
+          fahemSignupParent,
+          fahemForgot,
+          fahemVerify,
+        ],
         slug     : "fahem",
         honest   : [
           "In progress: both the API and the frontend exist, but the platform is not deployed anywhere public.",
@@ -320,7 +335,16 @@ const projectsData = {
           "الواجهة فيها اختبارات وحدة وend-to-end (Vitest وPlaywright) وDockerfile بتاعها.",
         ],
         tech     : ["NestJS", "TypeScript", "Prisma", "Postgres", "Redis", "BullMQ", "MinIO", "Docker", "pnpm"],
-        images   : [fahemLanding, fahemSignIn],
+        images   : [
+          fahemLanding,
+          fahemSignIn,
+          fahemSignupPicker,
+          fahemSignupStudent,
+          fahemSignupTeacher,
+          fahemSignupParent,
+          fahemForgot,
+          fahemVerify,
+        ],
         slug     : "fahem",
         honest   : [
           "قيد التطوير: الـAPI والواجهة الاتنين موجودين، بس المنصة مش منشورة في أي مكان عام.",
