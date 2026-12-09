@@ -37,8 +37,8 @@ export default function Header() {
   const navItems = [
     { key: "home", path: "/" },
     { key: "about", path: "/about" },
-    { key: "projects", path: "/projects" },
     { key: "freelance", path: "#freelance", anchor: true },
+    { key: "projects", path: "/projects" },
     { key: "contact", path: "/contact" },
   ];
   const isActiveLink = (path) => location.pathname === path;

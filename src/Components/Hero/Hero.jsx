@@ -71,13 +71,13 @@ export default function Hero() {
           <p>{t.desc}</p>
 
           <div className="pf-hero-actions">
-            <a href="#portfolio" className="btn-main">
-              <i className="fas fa-rocket"></i>
-              {t.cta1}
-            </a>
             <a href="#freelance" className="btn-main">
               <i className="fas fa-briefcase"></i>
               {t.ctaFreelance}
+            </a>
+            <a href="#portfolio" className="btn-main">
+              <i className="fas fa-rocket"></i>
+              {t.cta1}
             </a>
             <a href="/cv.pdf" download="Osama_Kamal_CV.pdf" className="pf-btn-ghost">
               <i className="fas fa-file-arrow-down"></i>
