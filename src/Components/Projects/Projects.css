@@ -67,3 +67,5 @@
 
 @media (max-width: 1024px) { .pf-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 768px) { .pf-grid { grid-template-columns: 1fr; } }
+
+#portfolio { scroll-margin-top: 84px; }

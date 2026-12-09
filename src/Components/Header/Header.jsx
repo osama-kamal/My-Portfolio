@@ -67,8 +67,21 @@ export default function Header() {
                     onClick={(e) => {
                       e.preventDefault();
                       setIsMobileMenuOpen(false);
-                      const go = () => document.getElementById("freelance")?.scrollIntoView({ behavior: "smooth", block: "start" });
-                      if (location.pathname !== "/") { navigate("/"); setTimeout(go, 450); } else { go(); }
+                      const go = () =>
+                        requestAnimationFrame(() => {
+                          document.getElementById("freelance")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                        });
+                      if (location.pathname !== "/") {
+                        navigate("/");
+                        let tries = 0;
+                        const tick = setInterval(() => {
+                          tries += 1;
+                          if (document.getElementById("freelance") || tries > 40) {
+                            clearInterval(tick);
+                            setTimeout(go, 150);
+                          }
+                        }, 50);
+                      } else { go(); }
                     }}
                   >
                     {t[item.key]}
