@@ -9,6 +9,8 @@
   align-items: center;
   position: relative;
   overflow: hidden;
+  /* the header is fixed, so the hero content starts below it now that the page opens at the top */
+  padding-top: 72px;
   background: var(--body-bg);
   color: var(--white);
   border-bottom: 1px solid var(--glass-border);

@@ -29,6 +29,7 @@ export default function ScrollManager() {
   const location = useLocation();
   const navigationType = useNavigationType();
   const currentKey = useRef(location.key);
+  const restoring = useRef(false);
 
   useEffect(() => {
     if ('scrollRestoration' in window.history) {
@@ -39,6 +40,7 @@ export default function ScrollManager() {
   useEffect(() => {
     let frame = 0;
     const record = () => {
+      if (restoring.current) return;
       const store = readStore();
       store[currentKey.current] = Math.round(window.scrollY);
       saveStore(store);
@@ -65,21 +67,33 @@ export default function ScrollManager() {
       const target = store[location.key];
       if (target === undefined) return undefined;
 
+      // Lazy images keep growing the page after the route renders, so re-apply the
+      // offset for a moment until the page is tall enough to hold it. Recording is
+      // paused meanwhile so a clamped value never overwrites the real one.
+      restoring.current = true;
       let cancelled = false;
-      const cancel = () => { cancelled = true; };
+      const cancel = () => {
+        cancelled = true;
+        restoring.current = false;
+      };
       window.addEventListener('touchstart', cancel, { passive: true, once: true });
       window.addEventListener('wheel', cancel, { passive: true, once: true });
+      window.addEventListener('keydown', cancel, { once: true });
 
-      window.scrollTo(0, target);
-      const timers = [120, 320].map((delay) => setTimeout(() => {
-        if (!cancelled) window.scrollTo(0, target);
+      const attempts = [0, 80, 200, 400, 700, 1100, 1600, 2200];
+      const timers = attempts.map((delay, index) => setTimeout(() => {
+        if (cancelled) return;
+        window.scrollTo(0, target);
+        if (index === attempts.length - 1) restoring.current = false;
       }, delay));
 
       return () => {
         cancelled = true;
+        restoring.current = false;
         timers.forEach(clearTimeout);
         window.removeEventListener('touchstart', cancel);
         window.removeEventListener('wheel', cancel);
+        window.removeEventListener('keydown', cancel);
       };
     }
 
