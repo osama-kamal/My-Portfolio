@@ -22,7 +22,8 @@
 
 .back-button {
   position: absolute;
-  top: 24px;
+  /* clear the fixed header (65px) now that project pages open at the top */
+  top: 84px;
   left: 16px;
   z-index: 10;
   backdrop-filter: none;

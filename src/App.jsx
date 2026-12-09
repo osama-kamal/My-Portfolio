@@ -6,11 +6,13 @@ import AboutMe from "./Components/AboutMe/AboutMe";
 import ProjectDetails from "./Pages/ProjectDetails";
 import ContactMe from "./Components/ContactMe/ContactMe";
 import Projects from "./Components/Projects/Projects";
+import ScrollManager from "./Utils/ScrollManager";
 
 
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollManager />
       <Routes>
         {/* Main Layout with Header */}
         <Route path="/" element={<MainLayouts />}>
