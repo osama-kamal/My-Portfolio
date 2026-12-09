@@ -53,6 +53,9 @@ const Projects = () => {
                   ) : null}
                 </div>
                 <div className="pf-card-badge">{project.category}</div>
+                {project.status && project.image && (
+                  <div className="pf-card-status">{project.status}</div>
+                )}
                 <div className="pf-card-num">{String(index + 1).padStart(2, '0')}</div>
               </div>
               <div className="pf-card-body">
