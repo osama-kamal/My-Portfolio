@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useMode } from "../../Utils/Context/ModeContext";
 import { useLanguage } from "../../Utils/Context/LanguageContext";
 import { Sun, Moon, Globe } from "lucide-react";
@@ -11,6 +11,7 @@ export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 60);
@@ -27,8 +28,8 @@ export default function Header() {
   }, [isMobileMenuOpen]);
 
   const translations = {
-    en: { home: "Home", about: "About", projects: "Projects", contact: "Contact", brand: "MyPortfolio", cta: "Contact Us" },
-    ar: { home: "الرئيسية", about: "عنّي", projects: "المشاريع", contact: "تواصل", brand: "معرض أعمالي", cta: "تواصل معنا" },
+    en: { home: "Home", about: "About", projects: "Projects", freelance: "Freelance", contact: "Contact", brand: "MyPortfolio", cta: "Contact Us" },
+    ar: { home: "الرئيسية", about: "عنّي", projects: "المشاريع", freelance: "شغل حر", contact: "تواصل", brand: "معرض أعمالي", cta: "تواصل معنا" },
   };
   const t = translations[language];
   const isRTL = language === "ar";
@@ -37,6 +38,7 @@ export default function Header() {
     { key: "home", path: "/" },
     { key: "about", path: "/about" },
     { key: "projects", path: "/projects" },
+    { key: "freelance", path: "#freelance", anchor: true },
     { key: "contact", path: "/contact" },
   ];
   const isActiveLink = (path) => location.pathname === path;
@@ -58,9 +60,24 @@ export default function Header() {
 
             {navItems.map((item) => (
               <li key={item.key}>
+                {item.anchor ? (
+                  <a
+                    href={item.path}
+                    className="nav-link"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setIsMobileMenuOpen(false);
+                      const go = () => document.getElementById("freelance")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                      if (location.pathname !== "/") { navigate("/"); setTimeout(go, 450); } else { go(); }
+                    }}
+                  >
+                    {t[item.key]}
+                  </a>
+                ) : (
                 <Link to={item.path} className={`nav-link ${isActiveLink(item.path) ? "active" : ""}`}>
                   {t[item.key]}
                 </Link>
+                )}
               </li>
             ))}
 

@@ -16,6 +16,8 @@ import platformCourse   from '../assets/platform-course.jpg';
 import platformAdmin    from '../assets/platform-admin.jpg';
 import platformStudents from '../assets/platform-students.jpg';
 import platformPayments from '../assets/platform-payments.jpg';
+import fahemLanding      from '../assets/fahem-landing.jpg';
+import fahemSignIn       from '../assets/fahem-signin.jpg';
 
 // ─── Card-level thumbnail map ─────────────────────────
 export const projectThumbnails = {
@@ -166,11 +168,11 @@ const projectsData = {
           "The frontend carries unit and end-to-end tests (Vitest and Playwright) and its own Docker image.",
         ],
         tech     : ["NestJS", "TypeScript", "Prisma", "Postgres", "Redis", "BullMQ", "MinIO", "Docker", "pnpm"],
-        images   : [],
+        images   : [fahemLanding, fahemSignIn],
         slug     : "fahem",
         honest   : [
           "In progress: both the API and the frontend exist, but the platform is not deployed anywhere public.",
-          "No screenshots yet: the UI needs the API and its database running, which takes Docker.",
+          "The screenshots come from running the frontend locally; the portals need the API and its database, so they are not shown.",
           "Commerce, the last backend stage, has not been started.",
         ],
       },
@@ -318,11 +320,11 @@ const projectsData = {
           "الواجهة فيها اختبارات وحدة وend-to-end (Vitest وPlaywright) وDockerfile بتاعها.",
         ],
         tech     : ["NestJS", "TypeScript", "Prisma", "Postgres", "Redis", "BullMQ", "MinIO", "Docker", "pnpm"],
-        images   : [],
+        images   : [fahemLanding, fahemSignIn],
         slug     : "fahem",
         honest   : [
           "قيد التطوير: الـAPI والواجهة الاتنين موجودين، بس المنصة مش منشورة في أي مكان عام.",
-          "مفيش سكرين شوت لسه: الواجهة محتاجة الـAPI وقاعدة بياناته شغالين، وده محتاج Docker.",
+          "الصور من تشغيل الواجهة محليًا؛ بوابات الطالب والمدرس والإدارة محتاجة الـAPI وقاعدة بياناته، فمش معروضة.",
           "التجارة، آخر مرحلة في الباك إند، ما اتبدأتش.",
         ],
       },

@@ -19,6 +19,7 @@ export default function Hero() {
       title3: "Applications",
       desc: "Full-stack web apps and management systems built with the MERN stack, with live demos and honest notes on what works.",
       cta1: "Explore My Work",
+      ctaFreelance: "Freelance Work",
       cta2: "View My Work",
       name: "Osama Kamal",
       role: "MERN Stack Developer",
@@ -33,6 +34,7 @@ export default function Hero() {
       title3: "عملية",
       desc: "تطبيقات ويب متكاملة وأنظمة إدارة باستخدام MERN Stack، مع عروض حية وملاحظات صريحة عما يعمل.",
       cta1: "استكشف أعمالي",
+      ctaFreelance: "شغل حر",
       cta2: "عرض أعمالي",
       name: "أسامة كمال",
       role: "مطور MERN",
@@ -72,6 +74,10 @@ export default function Hero() {
             <a href="#portfolio" className="btn-main">
               <i className="fas fa-rocket"></i>
               {t.cta1}
+            </a>
+            <a href="#freelance" className="btn-main">
+              <i className="fas fa-briefcase"></i>
+              {t.ctaFreelance}
             </a>
             <a href="/cv.pdf" download="Osama_Kamal_CV.pdf" className="pf-btn-ghost">
               <i className="fas fa-file-arrow-down"></i>

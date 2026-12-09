@@ -426,3 +426,12 @@
   margin: 0;
 }
 .honest-list li { margin-bottom: .35rem; }
+
+/* quiet period line: plain text, not a pill */
+.project-period {
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  width: auto !important;
+  display: inline-block !important;
+}
