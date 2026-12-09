@@ -226,8 +226,8 @@ const ProjectDetails = () => {
 
           {/* Technologies */}
           <Row className="project-technologies">
-            <Col lg={12} className="animate-on-scroll">
-              <h3 className="section-title mb-4">
+            <Col lg={12}>
+              <h3 className="section-title mb-4 animate-on-scroll">
                 {language === 'en' ? 'Technologies Used' : 'التقنيات المستخدمة'}
               </h3>
               <div className="tech-badges">
