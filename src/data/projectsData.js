@@ -155,7 +155,7 @@ const projectsData = {
         status      : "In progress",
         image       : fahemLanding,
         description : "A multi-curriculum, Arabic-first learning platform for MENA: students, teachers, parents and admins across five education systems. In development, not deployed publicly.",
-        fullDescription: "A pnpm monorepo. The API is a NestJS modular monolith on Prisma and Postgres, with Redis, a BullMQ worker, MinIO object storage and Mailpit for local mail. The frontend is a Next.js 16 App Router app, Arabic-first and RTL with English alongside it, built against a shared package of Zod schemas, types and events. On the backend, stages 0 to 5 are in place: foundation, identity and access, the academic hierarchy, content and learning, the video pipeline, and assessment; seeding creates 65 permissions and 14 roles. On the frontend, the landing page and the whole auth surface are built (sign-in, TOTP two-factor, password recovery, and separate student, teacher and parent sign-up flows), with portal routes for the student, teacher, parent and admin areas. Stage 6, commerce, is next.",
+        fullDescription: "Fahem is an Arabic learning platform that brings the whole school into one place. Students find their courses, exams and academic progress, parents follow their child's level as it happens, teachers upload content, grade and assess, and the administration manages permissions, payments and reports. The platform runs in Arabic and English, with more than 45 lectures, 65 exams and 14 permission roles, and it protects accounts with an extra verification step at sign-in.",
         shortDescription: "Arabic-first EdTech platform in development: NestJS API on Prisma/Postgres, plus a Next.js 16 frontend in Arabic and English.",
         features: [
           "NestJS modular monolith with typed, validated configuration, and health and readiness probes.",
@@ -317,7 +317,7 @@ const projectsData = {
         image       : fahemLanding,
         description : "منصة تعليمية متعددة المناهج وعربية أولًا لمنطقة الشرق الأوسط: طلاب ومدرسين وأولياء أمور وإداريين على خمس أنظمة تعليمية. قيد التطوير، ومش منشورة للعامة.",
         fullDescription: "فاهم منصة تعليمية عربية بتجمع المدرسة كلها في مكان واحد. الطالب بيلاقي كورساته وامتحاناته وتقدّمه الدراسي، وولي الأمر بيتابع مستوى ابنه أول بأول، والمدرس بيرفع المحتوى ويصحّح ويقيس، والإدارة بتدير الصلاحيات والمدفوعات والتقارير. المنصة شغالة بالعربي والإنجليزي، فيها أكتر من ٤٥ محاضرة و٦٥ امتحان و١٤ دور صلاحيات، وبتحمي الحسابات بخطوة تحقق إضافية عند الدخول.",
-        shortDescription: "منصة تعليمية عربية قيد التطوير: API بـNestJS على Prisma/Postgres، وواجهة Next.js 16 بالعربي والإنجليزي.",
+        shortDescription: "منصة تعليمية عربية متعددة الأنظمة للطلاب والمدرسين وأولياء الأمور والإدارة.",
         features: [
           "مونوليث موديولار بـNestJS بإعدادات متحققة وhealth وreadiness probes.",
           "هوية وصلاحيات على 65 صلاحية و14 دور، مع outbox وqueue worker.",
