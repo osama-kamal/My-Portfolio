@@ -10,7 +10,7 @@
   position: relative;
   overflow: hidden;
   /* the header is fixed, so the hero content starts below it now that the page opens at the top */
-  padding-top: 72px;
+  padding-top: 84px;
   background: var(--body-bg);
   color: var(--white);
   border-bottom: 1px solid var(--glass-border);
@@ -24,8 +24,8 @@
 
 .back-button {
   position: absolute;
-  /* clear the fixed header (65px) now that project pages open at the top */
-  top: 84px;
+  /* clear the fixed header now that project pages open at the top */
+  top: 96px;
   left: 16px;
   z-index: 10;
   backdrop-filter: none;

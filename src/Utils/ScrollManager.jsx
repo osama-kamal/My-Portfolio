@@ -76,22 +76,30 @@ export default function ScrollManager() {
         cancelled = true;
         restoring.current = false;
       };
-      window.addEventListener('touchstart', cancel, { passive: true, once: true });
+      // touchmove, not touchstart: the tap that navigates here must not cancel the restore
+      window.addEventListener('touchmove', cancel, { passive: true, once: true });
       window.addEventListener('wheel', cancel, { passive: true, once: true });
       window.addEventListener('keydown', cancel, { once: true });
 
-      const attempts = [0, 80, 200, 400, 700, 1100, 1600, 2200];
+      const attempts = [0, 80, 200, 400, 700, 1100, 1600, 2200, 3000];
       const timers = attempts.map((delay, index) => setTimeout(() => {
         if (cancelled) return;
         window.scrollTo(0, target);
         if (index === attempts.length - 1) restoring.current = false;
       }, delay));
 
+      // late-loading images keep growing the page; re-apply while that happens
+      const observer = typeof ResizeObserver === 'function'
+        ? new ResizeObserver(() => { if (!cancelled) window.scrollTo(0, target); })
+        : null;
+      if (observer) observer.observe(document.body);
+
       return () => {
         cancelled = true;
         restoring.current = false;
         timers.forEach(clearTimeout);
-        window.removeEventListener('touchstart', cancel);
+        if (observer) observer.disconnect();
+        window.removeEventListener('touchmove', cancel);
         window.removeEventListener('wheel', cancel);
         window.removeEventListener('keydown', cancel);
       };
