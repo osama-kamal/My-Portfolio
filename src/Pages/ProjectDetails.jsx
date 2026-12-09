@@ -86,6 +86,7 @@ const ProjectDetails = () => {
                 <p className="demo-note stand-in-note">{projectsData[language].standInNote}</p>
               )}
             </Col>
+            {project.images && project.images.length > 0 && (
             <Col lg={6} className="hero-image animate-on-scroll">
               <div className="image-container">
                 <img src={project.images[0]} alt={project.title} className="main-image" />
@@ -94,6 +95,7 @@ const ProjectDetails = () => {
                 <div className="floating-shape shape-3"></div>
               </div>
             </Col>
+            )}
           </Row>
         </Container>
       </div>
@@ -137,6 +139,7 @@ const ProjectDetails = () => {
           )}
 
           {/* Gallery */}
+          {project.images && project.images.length > 0 && (
           <Row className="project-gallery mb-5">
             <Col lg={12}>
               <h2 className="section-title animate-on-scroll">
@@ -171,6 +174,7 @@ const ProjectDetails = () => {
               </div>
             </Col>
           </Row>
+          )}
 
           {/* Full Description */}
           <Row className="project-full-details mb-5">
