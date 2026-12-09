@@ -87,4 +87,11 @@
 }
 
 /* keep the section heading clear of the fixed header when jumped to */
-#freelance { scroll-margin-top: 84px; }
+#freelance {
+  scroll-margin-top: 84px;
+  background: rgba(148, 163, 184, 0.055);
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  padding-top: 92px;
+  padding-bottom: 92px;
+}
