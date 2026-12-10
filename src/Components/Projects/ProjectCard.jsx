@@ -69,26 +69,30 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
           <a onClick={handleProjectDetails} className="pf-card-link" style={{ cursor: 'pointer' }}>
             {moreDetailsLabel} <i className="fas fa-arrow-right"></i>
           </a>
-          {project.cardDemo && project.demoLink && (
-            <a
-              href={project.demoLink}
-              target="_blank"
-              rel="noreferrer"
-              className="pf-card-demo"
-            >
-              <i className="fas fa-external-link-alt"></i> {project.demoCta}
-            </a>
-          )}
-          {project.codeLink && (
-            <a
-              href={project.codeLink}
-              target="_blank"
-              rel="noreferrer"
-              className="pf-card-code"
-            >
-              <i className="fab fa-github"></i> {language === 'en' ? 'Code' : 'الكود'}
-            </a>
-          )}
+          {(project.cardDemo && project.demoLink) || project.codeLink ? (
+            <span className="pf-card-actions">
+              {project.cardDemo && project.demoLink && (
+                <a
+                  href={project.demoLink}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="pf-card-demo"
+                >
+                  <i className="fas fa-external-link-alt"></i> {project.demoCta}
+                </a>
+              )}
+              {project.codeLink && (
+                <a
+                  href={project.codeLink}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="pf-card-code"
+                >
+                  <i className="fab fa-github"></i> {language === 'en' ? 'Code' : 'الكود'}
+                </a>
+              )}
+            </span>
+          ) : null}
         </div>
       </div>
     </div>
