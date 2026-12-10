@@ -24,6 +24,17 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
           <a onClick={handleProjectDetails} className="pf-hover-btn primary" style={{ cursor: 'pointer' }}>
             <i className="fas fa-eye"></i> {language === 'en' ? 'View Details' : 'عرض التفاصيل'}
           </a>
+          {project.demoLink && (
+            <a
+              href={project.demoLink}
+              target="_blank"
+              rel="noreferrer"
+              className="pf-hover-btn secondary"
+              aria-label={project.demoCta}
+            >
+              <i className="fas fa-external-link-alt"></i>
+            </a>
+          )}
           {project.screens ? (
             <Link
               to={`/projects/${project.slug || project.id}/screens`}
@@ -32,10 +43,6 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
             >
               <i className="fas fa-images"></i>
             </Link>
-          ) : project.demoLink ? (
-            <a href={project.demoLink} target="_blank" rel="noreferrer" className="pf-hover-btn secondary">
-              <i className="fas fa-external-link-alt"></i>
-            </a>
           ) : project.codeLink ? (
             <a href={project.codeLink} target="_blank" rel="noreferrer" className="pf-hover-btn secondary">
               <i className="fab fa-github"></i>
@@ -51,9 +58,21 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
       <div className="pf-card-body">
         <h3>{project.shortTitle}</h3>
         <p>{project.shortDescription}</p>
-        <a onClick={handleProjectDetails} className="pf-card-link" style={{ cursor: 'pointer' }}>
-          {moreDetailsLabel} <i className="fas fa-arrow-right"></i>
-        </a>
+        <div className="pf-card-links">
+          <a onClick={handleProjectDetails} className="pf-card-link" style={{ cursor: 'pointer' }}>
+            {moreDetailsLabel} <i className="fas fa-arrow-right"></i>
+          </a>
+          {project.cardDemo && project.demoLink && (
+            <a
+              href={project.demoLink}
+              target="_blank"
+              rel="noreferrer"
+              className="pf-card-demo"
+            >
+              <i className="fas fa-external-link-alt"></i> {project.demoCta}
+            </a>
+          )}
+        </div>
       </div>
     </div>
   );

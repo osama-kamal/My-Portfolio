@@ -70,8 +70,20 @@
 .pf-card-body { padding: 22px 24px 24px; flex-grow: 1; display: flex; flex-direction: column; }
 .pf-card-body h3 { font-size: 1.25rem; font-weight: 800; color: var(--white); margin-bottom: 10px; line-height: 1.3; font-family: 'Tajawal', sans-serif; }
 .pf-card-body p { color: var(--gray); font-size: 0.92rem; line-height: 1.65; margin-bottom: 18px; flex-grow: 1; }
+.pf-card-links { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.pf-card-demo {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 7px 14px; border-radius: 999px;
+    border: 1px solid rgba(var(--primary-rgb), 0.45);
+    color: var(--primary); text-decoration: none;
+    font-weight: 700; font-size: 0.82rem;
+    transition: all 0.3s ease;
+}
 .pf-card-link { display: inline-flex; align-items: center; gap: 8px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 0.88rem; transition: gap 0.3s ease; cursor: pointer; }
 .pf-card-link:hover { gap: 14px; }
+@media (hover: hover) and (pointer: fine) {
+  .pf-card-demo:hover { background: rgba(var(--primary-rgb), 0.12); }
+}
 
 @media (max-width: 1024px) { .pf-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 768px) { .pf-grid { grid-template-columns: 1fr; } }

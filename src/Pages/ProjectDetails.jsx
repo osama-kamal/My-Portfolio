@@ -63,16 +63,16 @@ const ProjectDetails = () => {
               <p className="project-period">{project.period}</p>
               <p className="project-description">{project.description}</p>
               <div className="hero-buttons">
-                {project.screens && (
-                  <Button variant="primary" onClick={() => navigate(`/projects/${project.slug || project.id}/screens`)}>
-                    <i className="fas fa-images me-2"></i>
-                    {project.demoLabel || (language === 'en' ? 'See the screens' : 'شوف الشاشات')}
-                  </Button>
-                )}
                 {project.demoLink && (
                   <Button variant="primary" href={project.demoLink} target="_blank">
                     <i className="fas fa-external-link-alt me-2"></i>
-                    {language === 'en' ? 'Live Demo' : 'عرض التجريب'}
+                    {project.demoCta || (language === 'en' ? 'Live Demo' : 'عرض التجريب')}
+                  </Button>
+                )}
+                {project.screens && (
+                  <Button variant="outline-light" onClick={() => navigate(`/projects/${project.slug || project.id}/screens`)}>
+                    <i className="fas fa-images me-2"></i>
+                    {project.demoLabel || (language === 'en' ? 'See the screens' : 'شوف الشاشات')}
                   </Button>
                 )}
                 {project.codeLink && (
@@ -82,6 +82,12 @@ const ProjectDetails = () => {
                   </Button>
                 )}
               </div>
+              {project.demoCredentials && (
+                <p className="demo-login">
+                  <i className="fas fa-key"></i>
+                  <span>{project.demoCredentials}</span>
+                </p>
+              )}
               {project.demoLink && (
                 <p className="demo-note">
                   <i className="fas fa-circle-info me-2"></i>
