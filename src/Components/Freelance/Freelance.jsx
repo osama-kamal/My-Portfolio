@@ -113,7 +113,7 @@ const Freelance = () => {
   return (
     <section id="freelance" className="fl-section">
       <Container>
-        <div className="fl-head" data-aos="fade-up">
+        <div className="fl-head" data-aos="fade-up" data-scroll-anchor>
           <div className="section-label">
             <i className="fas fa-handshake"></i> {t.label}
           </div>

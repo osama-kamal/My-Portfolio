@@ -4,6 +4,7 @@ import { useMode } from "../../Utils/Context/ModeContext";
 import { useLanguage } from "../../Utils/Context/LanguageContext";
 import { Sun, Moon, Globe } from "lucide-react";
 import "./Header.css";
+import scrollToAnchor from "../../Utils/scrollToAnchor";
 
 export default function Header() {
   const { mode, toggleMode } = useMode();
@@ -69,7 +70,7 @@ export default function Header() {
                       setIsMobileMenuOpen(false);
                       const go = () =>
                         requestAnimationFrame(() => {
-                          document.getElementById("freelance")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                          scrollToAnchor("freelance");
                         });
                       if (location.pathname !== "/") {
                         navigate("/");

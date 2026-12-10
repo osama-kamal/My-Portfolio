@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import "./Hero.css";
+import scrollToAnchor from "../../Utils/scrollToAnchor";
 import { useLanguage } from "../../Utils/Context/LanguageContext";
 import { useMode } from "../../Utils/Context/ModeContext";
 import orcaHeroImg from "../../assets/orca-hero.jpg";
@@ -47,15 +48,7 @@ export default function Hero() {
 
   const scrollToSection = (id) => (event) => {
     event.preventDefault();
-    const target = document.getElementById(id);
-    if (!target) return;
-    const header = document.getElementById("main-header");
-    const offset = (header ? header.getBoundingClientRect().height : 0) + 12;
-    const top = target.getBoundingClientRect().top + window.scrollY - offset;
-    window.scrollTo({ top, behavior: "smooth" });
-    if (window.history && window.history.replaceState) {
-      window.history.replaceState(null, "", `#${id}`);
-    }
+    scrollToAnchor(id);
   };
 
 
