@@ -64,7 +64,9 @@
     border: 1px solid var(--glass-border); color: var(--white); text-decoration: none; font-weight: 700; font-size: 1rem;
     transition: all 0.35s ease; background: var(--glass); backdrop-filter: blur(10px);
 }
-.pf-btn-ghost:hover { border-color: var(--primary); color: var(--primary); background: rgba(var(--primary-rgb), 0.08); transform: translateY(-3px); }
+@media (hover: hover) and (pointer: fine) {
+  .pf-btn-ghost:hover { border-color: var(--primary); color: var(--primary); background: rgba(var(--primary-rgb), 0.08); transform: translateY(-3px); }
+}
 .pf-stats-row {
     display: flex; align-items: center; gap: 28px; padding: 20px 28px;
     background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border);
@@ -104,7 +106,9 @@
     display: flex; align-items: center; justify-content: center; color: var(--gray);
     text-decoration: none; animation: scrollBounce 2s ease-in-out infinite; z-index: 2; transition: all 0.3s;
 }
-.pf-scroll-cue:hover { border-color: var(--primary); color: var(--primary); }
+@media (hover: hover) and (pointer: fine) {
+  .pf-scroll-cue:hover { border-color: var(--primary); color: var(--primary); }
+}
 @keyframes scrollBounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(8px)} }
 
 [data-theme="light"] .pf-stats-row, body[data-theme="light"] .pf-stats-row { background: rgba(0,0,0,0.03); }

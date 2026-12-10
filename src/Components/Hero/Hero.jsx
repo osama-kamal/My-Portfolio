@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import "./Hero.css";
 import scrollToAnchor from "../../Utils/scrollToAnchor";
 import { useLanguage } from "../../Utils/Context/LanguageContext";
@@ -46,10 +46,35 @@ export default function Hero() {
   };
   const t = texts[language];
 
+  // The tap is handled on touchend as well as click. On a phone the click is
+  // sometimes spent on the first tap (a tap that stops a still-scrolling page,
+  // or a tap the browser uses to apply hover), and touchend always arrives.
+  const touchStart = useRef(null);
+  const lastTouchJump = useRef(0);
+
   const scrollToSection = (id) => (event) => {
     event.preventDefault();
+    if (Date.now() - lastTouchJump.current < 700) return; // already handled on touchend
     scrollToAnchor(id);
   };
+
+  const tapProps = (id) => ({
+    onTouchStart: (event) => {
+      const touch = event.touches[0];
+      touchStart.current = { x: touch.clientX, y: touch.clientY, at: Date.now() };
+    },
+    onTouchEnd: (event) => {
+      const start = touchStart.current;
+      touchStart.current = null;
+      if (!start) return;
+      const touch = event.changedTouches[0];
+      const moved = Math.hypot(touch.clientX - start.x, touch.clientY - start.y);
+      if (moved > 12 || Date.now() - start.at > 700) return; // that was a scroll, not a tap
+      lastTouchJump.current = Date.now();
+      scrollToAnchor(id);
+    },
+    onClick: scrollToSection(id),
+  });
 
 
   return (
@@ -78,11 +103,11 @@ export default function Hero() {
           <p>{t.desc}</p>
 
           <div className="pf-hero-actions">
-            <a href="#freelance" className="btn-main" onClick={scrollToSection("freelance")}>
+            <a href="#freelance" className="btn-main" {...tapProps("freelance")}>
               <i className="fas fa-briefcase"></i>
               {t.ctaFreelance}
             </a>
-            <a href="#portfolio" className="btn-main" onClick={scrollToSection("portfolio")}>
+            <a href="#portfolio" className="btn-main" {...tapProps("portfolio")}>
               <i className="fas fa-rocket"></i>
               {t.cta1}
             </a>
@@ -132,7 +157,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <a href="#portfolio" className="pf-scroll-cue" onClick={scrollToSection("portfolio")}>
+      <a href="#portfolio" className="pf-scroll-cue" {...tapProps("portfolio")}>
         <i className="fas fa-chevron-down"></i>
       </a>
     </section>
