@@ -1,0 +1,54 @@
+import { useNavigate } from 'react-router-dom';
+import './Projects.css';
+
+// One project card. Shared by the projects grid and the freelance section so
+// both render exactly the same card.
+const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
+  const navigate = useNavigate();
+
+  const handleProjectDetails = () => navigate(`/projects/${project.slug || project.id}`);
+
+  return (
+    <div className="pf-card project-item" data-aos="fade-up" data-aos-delay={(index % 3) * 120}>
+      <div className="pf-card-img">
+        {project.image ? (
+          <img src={project.image} alt={project.title} loading="lazy" />
+        ) : (
+          <div className="pf-card-img-empty">
+            <i className="fas fa-diagram-project"></i>
+            <span>{project.shortTitle}</span>
+            {project.status && <small>{project.status}</small>}
+          </div>
+        )}
+        <div className="pf-card-hover">
+          <a onClick={handleProjectDetails} className="pf-hover-btn primary" style={{ cursor: 'pointer' }}>
+            <i className="fas fa-eye"></i> {language === 'en' ? 'View Details' : 'عرض التفاصيل'}
+          </a>
+          {project.demoLink ? (
+            <a href={project.demoLink} target="_blank" rel="noreferrer" className="pf-hover-btn secondary">
+              <i className="fas fa-external-link-alt"></i>
+            </a>
+          ) : project.codeLink ? (
+            <a href={project.codeLink} target="_blank" rel="noreferrer" className="pf-hover-btn secondary">
+              <i className="fab fa-github"></i>
+            </a>
+          ) : null}
+        </div>
+        <div className="pf-card-badge">{project.category}</div>
+        {project.status && project.image && (
+          <div className="pf-card-status">{project.status}</div>
+        )}
+        <div className="pf-card-num">{String(index + 1).padStart(2, '0')}</div>
+      </div>
+      <div className="pf-card-body">
+        <h3>{project.shortTitle}</h3>
+        <p>{project.shortDescription}</p>
+        <a onClick={handleProjectDetails} className="pf-card-link" style={{ cursor: 'pointer' }}>
+          {moreDetailsLabel} <i className="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  );
+};
+
+export default ProjectCard;

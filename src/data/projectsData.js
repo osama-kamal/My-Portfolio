@@ -119,6 +119,7 @@ const projectsData = {
         demoLink : "https://platform-virid-beta.vercel.app",
         images   : [platformLanding, platformCourse, platformAdmin, platformStudents, platformPayments],
         slug     : "academy-platform",
+        freelance: true,
         honest   : [
           "Arabic-only interface (RTL). There is no English version.",
           "Subscriptions are paid by InstaPay transfer and approved by hand in the admin panel; there is no card checkout.",
@@ -162,6 +163,7 @@ const projectsData = {
           fahemVerify,
         ],
         slug     : "fahem",
+        freelance: true,
         honest   : [
           "In progress: both the API and the frontend exist, but the platform is not deployed anywhere public.",
           "The screenshots come from running the frontend locally; the portals need the API and its database, so they are not shown.",
@@ -278,6 +280,7 @@ const projectsData = {
         demoLink : "https://platform-virid-beta.vercel.app",
         images   : [platformLanding, platformCourse, platformAdmin, platformStudents, platformPayments],
         slug     : "academy-platform",
+        freelance: true,
         honest   : [
           "الواجهة عربي بس (RTL)، مفيش نسخة إنجليزية.",
           "الاشتراكات بتتدفع تحويل InstaPay وبتتقبل بإيد في لوحة الإدارة، مفيش دفع بالكارت.",
@@ -321,6 +324,7 @@ const projectsData = {
           fahemVerify,
         ],
         slug     : "fahem",
+        freelance: true,
         honest   : [
           "قيد التطوير: الـAPI والواجهة الاتنين موجودين، بس المنصة مش منشورة في أي مكان عام.",
           "الصور من تشغيل الواجهة محليًا؛ بوابات الطالب والمدرس والإدارة محتاجة الـAPI وقاعدة بياناته، فمش معروضة.",

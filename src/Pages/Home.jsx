@@ -11,8 +11,8 @@ export default function Home() {
     <>
       <Hero />
       <AboutMe />
-      <Freelance />
       <Projects />
+      <Freelance />
       <MySkills />
       <ContactMe />
     </>

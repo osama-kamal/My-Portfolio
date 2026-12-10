@@ -1,6 +1,8 @@
 import { Container } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../../Utils/Context/LanguageContext";
+import projectsData from "../../data/projectsData";
+import ProjectCard from "../Projects/ProjectCard";
 import "./Freelance.css";
 
 const content = {
@@ -105,6 +107,8 @@ const content = {
 const Freelance = () => {
   const { language } = useLanguage();
   const t = content[language] || content.en;
+  const projectData = projectsData[language];
+  const freelanceProjects = projectData.projects.filter((p) => p.freelance);
 
   return (
     <section id="freelance" className="fl-section">
@@ -120,6 +124,18 @@ const Freelance = () => {
           <div className="accent-line"></div>
         </div>
 
+        <div className="pf-grid fl-projects">
+          {freelanceProjects.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              index={index}
+              language={language}
+              moreDetailsLabel={projectData.moreDetails}
+            />
+          ))}
+        </div>
+
         <h3 className="fl-subhead" data-aos="fade-up">{t.servicesTitle}</h3>
         <div className="fl-services">
           {t.services.map((s, i) => (
@@ -133,22 +149,7 @@ const Freelance = () => {
           ))}
         </div>
 
-        <h3 className="fl-subhead" data-aos="fade-up">{t.clientsTitle}</h3>
-        <div className="fl-clients">
-          {t.clients.map((c, i) => (
-            <div key={c.name} className="fl-client" data-aos="fade-up" data-aos-delay={i * 100}>
-              <div className="fl-client-top">
-                <span className="fl-client-name">{c.name}</span>
-                <span className="fl-client-period">{c.period}</span>
-              </div>
-              <span className="fl-client-role">{c.role}</span>
-              <p>{c.text}</p>
-            </div>
-          ))}
-        </div>
-
         <div className="fl-note" data-aos="fade-up">
-          <p>{t.note}</p>
           <div className="fl-cta">
             <span>{t.cta}</span>
             <Link to="/contact" className="fl-cta-btn">

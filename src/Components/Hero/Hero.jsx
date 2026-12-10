@@ -139,7 +139,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <a href="#portfolio" className="pf-scroll-cue">
+      <a href="#portfolio" className="pf-scroll-cue" onClick={scrollToSection("portfolio")}>
         <i className="fas fa-chevron-down"></i>
       </a>
     </section>

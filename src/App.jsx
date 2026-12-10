@@ -18,7 +18,7 @@ export default function App() {
         <Route path="/" element={<MainLayouts />}>
           <Route index element={<Home />} />
           <Route path="/about" element={<AboutMe />} />
-          <Route path="/projects" element={<Projects />} />
+          <Route path="/projects" element={<Projects group="all" />} />
           <Route path="/contact" element={<ContactMe />} />
           <Route path="/project/:id" element={<ProjectDetails />} />
           <Route path="/projects/:id" element={<ProjectDetails />} />
