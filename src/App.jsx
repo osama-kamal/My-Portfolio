@@ -4,6 +4,7 @@ import MainLayouts from "./Layouts/MainLayouts";
 import Home from "./Pages/Home";
 import AboutMe from "./Components/AboutMe/AboutMe";
 import ProjectDetails from "./Pages/ProjectDetails";
+import ProjectScreens from "./Pages/ProjectScreens";
 import ContactMe from "./Components/ContactMe/ContactMe";
 import Projects from "./Components/Projects/Projects";
 import ScrollManager from "./Utils/ScrollManager";
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/projects" element={<Projects group="all" />} />
           <Route path="/contact" element={<ContactMe />} />
           <Route path="/project/:id" element={<ProjectDetails />} />
+          <Route path="/projects/:id/screens" element={<ProjectScreens />} />
           <Route path="/projects/:id" element={<ProjectDetails />} />
           {/* Any other path (e.g. a mistyped or cached link) lands on the home page
               instead of rendering an empty layout. */}

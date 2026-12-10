@@ -63,6 +63,12 @@ const ProjectDetails = () => {
               <p className="project-period">{project.period}</p>
               <p className="project-description">{project.description}</p>
               <div className="hero-buttons">
+                {project.screens && (
+                  <Button variant="primary" onClick={() => navigate(`/projects/${project.slug || project.id}/screens`)}>
+                    <i className="fas fa-images me-2"></i>
+                    {project.demoLabel || (language === 'en' ? 'See the screens' : 'شوف الشاشات')}
+                  </Button>
+                )}
                 {project.demoLink && (
                   <Button variant="primary" href={project.demoLink} target="_blank">
                     <i className="fas fa-external-link-alt me-2"></i>

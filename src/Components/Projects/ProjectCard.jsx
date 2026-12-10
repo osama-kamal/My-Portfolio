@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import './Projects.css';
 
 // One project card. Shared by the projects grid and the freelance section so
@@ -24,7 +24,15 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
           <a onClick={handleProjectDetails} className="pf-hover-btn primary" style={{ cursor: 'pointer' }}>
             <i className="fas fa-eye"></i> {language === 'en' ? 'View Details' : 'عرض التفاصيل'}
           </a>
-          {project.demoLink ? (
+          {project.screens ? (
+            <Link
+              to={`/projects/${project.slug || project.id}/screens`}
+              className="pf-hover-btn secondary"
+              aria-label={project.demoLabel}
+            >
+              <i className="fas fa-images"></i>
+            </Link>
+          ) : project.demoLink ? (
             <a href={project.demoLink} target="_blank" rel="noreferrer" className="pf-hover-btn secondary">
               <i className="fas fa-external-link-alt"></i>
             </a>
