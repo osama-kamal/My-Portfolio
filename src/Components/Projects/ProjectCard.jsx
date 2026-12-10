@@ -35,7 +35,7 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
               <i className="fas fa-external-link-alt"></i>
             </a>
           )}
-          {project.screens ? (
+          {project.screens && (
             <Link
               to={`/projects/${project.slug || project.id}/screens`}
               className="pf-hover-btn secondary"
@@ -43,11 +43,18 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
             >
               <i className="fas fa-images"></i>
             </Link>
-          ) : project.codeLink ? (
-            <a href={project.codeLink} target="_blank" rel="noreferrer" className="pf-hover-btn secondary">
+          )}
+          {project.codeLink && (
+            <a
+              href={project.codeLink}
+              target="_blank"
+              rel="noreferrer"
+              className="pf-hover-btn secondary"
+              aria-label={language === 'en' ? 'Code' : 'الكود'}
+            >
               <i className="fab fa-github"></i>
             </a>
-          ) : null}
+          )}
         </div>
         <div className="pf-card-badge">{project.category}</div>
         {project.status && project.image && (
@@ -70,6 +77,16 @@ const ProjectCard = ({ project, index, language, moreDetailsLabel }) => {
               className="pf-card-demo"
             >
               <i className="fas fa-external-link-alt"></i> {project.demoCta}
+            </a>
+          )}
+          {project.codeLink && (
+            <a
+              href={project.codeLink}
+              target="_blank"
+              rel="noreferrer"
+              className="pf-card-code"
+            >
+              <i className="fab fa-github"></i> {language === 'en' ? 'Code' : 'الكود'}
             </a>
           )}
         </div>
