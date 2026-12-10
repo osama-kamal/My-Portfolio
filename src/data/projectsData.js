@@ -47,7 +47,7 @@ const projectsData = {
     demoNote     : 'Free hosting · the first visit after a quiet period may take a moment to start',
     standInNote  : 'If the demo is down, the video above shows the same flow.',
     projects: [
-{
+      {
         id          : "law360d-legal",
         title       : "Vendbase – Multi-Tenant E-Commerce SaaS Platform",
         shortTitle  : "Vendbase",
@@ -69,7 +69,7 @@ const projectsData = {
         standIn  : true,
         honest   : ["Demo mode: online payments are off, so checkout is Cash on Delivery only.", "The demo store has no shipping zones configured, so checkout warns about delivery but still accepts the order.", "There is no shared login for the demo store's dashboard. The 'Try the admin dashboard' button in the demo banner gives every visitor a private copy of the store to explore, deleted after about 24 hours."],
       },
-{
+      {
         id          : "muzdakhar-realestate",
         title       : "Pharmacy ERP – Pharmacy Management System",
         shortTitle  : "Pharmacy ERP",
@@ -90,7 +90,7 @@ const projectsData = {
         video    : "/videos/pharmacare-demo.mp4",
         honest   : ["Each visitor gets a private copy of the demo data, deleted after about 24 hours.", "Payments in the demo are simulated; no money moves.", "Arabic and English, on desktop and mobile."],
       },
-{
+      {
         id          : "academy-platform",
         title       : "Academy Platform – Production LMS",
         shortTitle  : "Academy LMS",
@@ -125,7 +125,7 @@ const projectsData = {
           "Student names and phone numbers are blurred in the screenshots on purpose.",
         ],
       },
-{
+      {
         id          : "fahem-platform",
         title       : "Fahem – Arabic-First EdTech Platform",
         shortTitle  : "Fahem",
@@ -168,7 +168,7 @@ const projectsData = {
           "Commerce, the last backend stage, has not been started.",
         ],
       },
-{
+      {
         id          : "diggipacks-support",
         title       : "Dental Clinic Management System",
         shortTitle  : "Dental Clinic",
@@ -206,7 +206,7 @@ const projectsData = {
     demoNote     : 'استضافة مجانية · أول زيارة بعد فترة خمول ممكن تاخد لحظة عشان تبدأ',
     standInNote  : 'لو الديمو وقع، الفيديو فوق بيوضح نفس الرحلة.',
     projects: [
-{
+      {
         id          : "law360d-legal",
         title       : "Vendbase - منصة تجارة إلكترونية SaaS متعددة المستأجرين",
         shortTitle  : "Vendbase",
@@ -228,7 +228,7 @@ const projectsData = {
         standIn  : true,
         honest   : ["وضع الديمو: الدفع الأونلاين مقفول، فالشيك أوت Cash on Delivery بس.", "المتجر التجريبي مالوش shipping zones، فالشيك أوت بيحذّر من التوصيل ومع ذلك بيقبل الأوردر.", "مفيش تسجيل دخول مشترك للوحة تحكم المتجر التجريبي. زرار 'Try the admin dashboard' في شريط الديمو بيدي كل زائر نسخة خاصة من المتجر يجرب بيها، وبتتمسح بعد حوالي 24 ساعة."],
       },
-{
+      {
         id          : "muzdakhar-realestate",
         title       : "Pharmacy ERP - نظام إدارة الصيدلية",
         shortTitle  : "Pharmacy ERP",
@@ -249,7 +249,7 @@ const projectsData = {
         video    : "/videos/pharmacare-demo.mp4",
         honest   : ["كل زائر بياخد نسخة خاصة من بيانات الديمو، بتتمسح بعد حوالي 24 ساعة.", "الدفع في الديمو محاكاة، مفيش أي مبلغ بيتحرك.", "عربي وإنجليزي، على الكمبيوتر والموبايل."],
       },
-{
+      {
         id          : "academy-platform",
         title       : "منصة أكاديمية – نظام إدارة تعلم شغال فعليًا",
         shortTitle  : "منصة تعليمية",
@@ -284,7 +284,7 @@ const projectsData = {
           "أسماء الطلاب وأرقام موبايلاتهم معمولها تمويه في الصور عن قصد.",
         ],
       },
-{
+      {
         id          : "fahem-platform",
         title       : "فاهم – منصة تعليمية عربية",
         shortTitle  : "فاهم",
@@ -327,7 +327,7 @@ const projectsData = {
           "التجارة، آخر مرحلة في الباك إند، ما اتبدأتش.",
         ],
       },
-{
+      {
         id          : "diggipacks-support",
         title       : "نظام إدارة عيادة أسنان",
         shortTitle  : "عيادة الأسنان",
