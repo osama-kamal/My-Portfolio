@@ -51,9 +51,14 @@
     display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
     color: #000; padding: 16px 36px; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 1rem;
     transition: all 0.4s cubic-bezier(0.165,0.84,0.44,1); box-shadow: 0 8px 25px rgba(var(--primary-rgb),0.35), inset 0 1px 0 rgba(255,255,255,0.25);
-    border: none; cursor: pointer;
+    border: none; cursor: pointer; touch-action: manipulation;
 }
-.btn-main:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 16px 40px rgba(var(--primary-rgb),0.55), 0 0 30px rgba(var(--primary-rgb),0.25); background: linear-gradient(135deg, #ffc94d 0%, var(--primary) 100%); }
+/* hover only on devices that have a real pointer: on touch, the first tap was
+   being spent applying these styles, which is why it took two taps to scroll */
+@media (hover: hover) and (pointer: fine) {
+  .btn-main:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 16px 40px rgba(var(--primary-rgb),0.55), 0 0 30px rgba(var(--primary-rgb),0.25); background: linear-gradient(135deg, #ffc94d 0%, var(--primary) 100%); }
+  
+}
 .pf-btn-ghost {
     display: inline-flex; align-items: center; gap: 10px; padding: 15px 30px; border-radius: 50px;
     border: 1px solid var(--glass-border); color: var(--white); text-decoration: none; font-weight: 700; font-size: 1rem;

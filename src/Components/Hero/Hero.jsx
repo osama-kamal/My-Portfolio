@@ -45,6 +45,20 @@ export default function Hero() {
   };
   const t = texts[language];
 
+  const scrollToSection = (id) => (event) => {
+    event.preventDefault();
+    const target = document.getElementById(id);
+    if (!target) return;
+    const header = document.getElementById("main-header");
+    const offset = (header ? header.getBoundingClientRect().height : 0) + 12;
+    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+    window.scrollTo({ top, behavior: "smooth" });
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, "", `#${id}`);
+    }
+  };
+
+
   return (
     <section className="pf-hero" id="home">
       <div className="pf-hero-bg">
@@ -71,11 +85,11 @@ export default function Hero() {
           <p>{t.desc}</p>
 
           <div className="pf-hero-actions">
-            <a href="#freelance" className="btn-main">
+            <a href="#freelance" className="btn-main" onClick={scrollToSection("freelance")}>
               <i className="fas fa-briefcase"></i>
               {t.ctaFreelance}
             </a>
-            <a href="#portfolio" className="btn-main">
+            <a href="#portfolio" className="btn-main" onClick={scrollToSection("portfolio")}>
               <i className="fas fa-rocket"></i>
               {t.cta1}
             </a>
