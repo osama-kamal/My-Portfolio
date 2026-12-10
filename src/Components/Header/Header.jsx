@@ -28,6 +28,14 @@ export default function Header() {
     return () => { document.body.style.overflow = ""; };
   }, [isMobileMenuOpen]);
 
+  // Close the drawer and release the scroll lock in the same tick. The effect
+  // above clears it a frame later, which is too late for a link that closes the
+  // drawer and then scrolls the page: the lock ate the first tap.
+  const closeMenu = () => {
+    setIsMobileMenuOpen(false);
+    document.body.style.overflow = "";
+  };
+
   const translations = {
     en: { home: "Home", about: "About", projects: "Projects", freelance: "Freelance", contact: "Contact", brand: "MyPortfolio", cta: "Contact Us" },
     ar: { home: "الرئيسية", about: "عنّي", projects: "المشاريع", freelance: "شغل حر", contact: "تواصل", brand: "معرض أعمالي", cta: "تواصل معنا" },
@@ -54,7 +62,7 @@ export default function Header() {
 
           <ul className={`nav-links ${isMobileMenuOpen ? "active" : ""}`} id="nav-links">
             <li className="nav-close-wrap">
-              <button className="nav-close-btn" onClick={() => setIsMobileMenuOpen(false)} aria-label="Close menu">
+              <button className="nav-close-btn" onClick={closeMenu} aria-label="Close menu">
                 <i className="fas fa-times"></i>
               </button>
             </li>
@@ -67,11 +75,13 @@ export default function Header() {
                     className="nav-link"
                     onClick={(e) => {
                       e.preventDefault();
-                      setIsMobileMenuOpen(false);
+                      closeMenu();
                       const go = () =>
-                        requestAnimationFrame(() => {
-                          scrollToAnchor("freelance");
-                        });
+                        requestAnimationFrame(() =>
+                          requestAnimationFrame(() => {
+                            scrollToAnchor("freelance");
+                          })
+                        );
                       if (location.pathname !== "/") {
                         navigate("/");
                         let tries = 0;
@@ -114,7 +124,7 @@ export default function Header() {
           </button>
         </nav>
       </header>
-      <div className={`nav-overlay ${isMobileMenuOpen ? "active" : ""}`} id="nav-overlay" onClick={() => setIsMobileMenuOpen(false)}></div>
+      <div className={`nav-overlay ${isMobileMenuOpen ? "active" : ""}`} id="nav-overlay" onClick={closeMenu}></div>
     </>
   );
 }
