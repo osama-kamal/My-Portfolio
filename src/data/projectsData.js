@@ -1,8 +1,8 @@
 // ─── Image Imports (real screenshots from the live demos, Nov 2026) ──────────
-import dentalCard   from '../assets/real-dental-card.jpg';
-import dental1      from '../assets/real-dental-1.jpg';
-import dental2      from '../assets/real-dental-2.jpg';
-import dental3      from '../assets/real-dental-3.jpg';
+import dentalGreenDashboard from '../assets/dental-green-dashboard.png';
+import dentalGreenPatient   from '../assets/dental-green-patient.png';
+import dentalGreenChart     from '../assets/dental-green-chart.png';
+import dentalGreenSignin    from '../assets/dental-green-signin.png';
 import ecomCard     from '../assets/real-ecom-card.jpg';
 import ecom1        from '../assets/real-ecom-1.jpg';
 import ecom2        from '../assets/real-ecom-2.jpg';
@@ -27,7 +27,7 @@ import fahemVerify       from '../assets/fahem-verify.jpg';
 
 // ─── Card-level thumbnail map ─────────────────────────
 export const projectThumbnails = {
-  diggipacks : dentalCard,
+  diggipacks : dentalGreenDashboard,
   law360d    : ecomCard,
   muzdakhar  : pharmacyCard,
 };
@@ -178,18 +178,18 @@ const projectsData = {
         category    : "Healthcare",
         status      : "Working demo",
         image       : dentalCard,
-        description : "A dental clinic app for patient records, appointments, treatment plans, invoicing and inventory. Built as an Electron desktop app, with a browser demo you can try right now.",
-        fullDescription: "A dental clinic management system built with React, TypeScript and Material UI. The real product is an Electron desktop app that keeps its data in a local SQLite database (sql.js). Staff manage patients, medical history, clinical notes and attachments, book appointments on a day/week/month calendar, plan treatments on a tooth chart, issue invoices with payments, track dental supplies, and generate reports as PDF or CSV. The live demo runs the same services and screens in the browser with made-up data.",
-        shortDescription: "Dental clinic app: patients, appointments, treatment plans, invoices, inventory and reports. Try the browser demo.",
-        features: ["Patient records with medical history, clinical notes and file attachments.", "Appointment calendar (day, week, month) that rejects double-booking, with reminders.", "Treatment plans with a tooth chart and status tracking.", "Invoices with partial payments, discounts and PDF export.", "Inventory with low-stock alerts and stock history.", "Reports (daily, revenue, visit history, inventory) exported as PDF or CSV.", "Role-based users: Administrator, Dentist, Receptionist."],
-        impact: ["Tests: 198 passing across 23 suites (Jest and fast-check) on the web-demo branch.", "The live demo is a browser build: data is made up and saved only in your own browser, so every visitor has a separate copy.", "The desktop app makes automatic daily backups. The browser demo does not.", "English interface only. Patients cannot book online; appointments are booked by staff.", "The demo is on free hosting, so the first load can be slow."],
+        description : "An Arabic-first dental clinic app for patient records, appointments, treatment plans, invoicing and inventory, in a green interface. Built as an Electron desktop app, with a browser demo you can try right now.",
+        fullDescription: "A dental clinic management system built with React, TypeScript and Material UI, with a fully Arabic right-to-left interface in a green theme. The real product is an Electron desktop app that keeps its data in a local SQLite database (sql.js). Staff manage patients, medical history, clinical notes and attachments, book appointments on a day/week/month calendar, plan treatments on a tooth chart, issue invoices with payments, track dental supplies, and generate reports as PDF or CSV. The browser demo runs the same services and screens with made-up data, in the earlier English build.",
+        shortDescription: "Arabic dental clinic app: patients, appointments, treatment plans, invoices, inventory and reports. Try the browser demo.",
+        features: ["Patient records with medical history, clinical notes and file attachments.", "Appointment calendar (day, week, month) that rejects double-booking, with reminders.", "Treatment plans with a tooth chart and status tracking.", "Invoices with partial payments, discounts and PDF export.", "Inventory with low-stock alerts and stock history.", "Reports (daily, revenue, visit history, inventory) exported as PDF or CSV.", "Role-based users: Administrator, Dentist, Receptionist.", "Arabic interface from right to left, in a green theme."],
+        impact: ["Tests: 198 passing across 23 suites (Jest and fast-check) on the web-demo branch.", "The browser demo is a browser build: data is made up and saved only in your own browser, so every visitor has a separate copy.", "The desktop app makes automatic daily backups. The browser demo does not.", "Arabic interface (RTL). Patients cannot book online; appointments are booked by staff.", "The demo is on free hosting, so the first load can be slow."],
         tech     : ["React", "TypeScript", "Material UI", "Electron", "SQLite (sql.js)", "PDFKit", "Jest"],
         demoLink : "https://dental-clinic-demo-ten.vercel.app/",
         codeLink : "https://github.com/osama-kamal/dental-clinic-management/tree/web-demo",
-        images   : [dental1, dental2, dental3],
+        images   : [dentalGreenDashboard, dentalGreenPatient, dentalGreenChart, dentalGreenSignin],
         slug     : "dental-clinic",
         video    : "/videos/dental-demo.mp4",
-        honest   : ["The live version is a browser demo: the data is made up and saved only in your browser.", "The real product is an Electron desktop app with a local SQLite database and daily backups.", "English interface only, and patients cannot book online; staff book every appointment."],
+        honest   : ["The screenshots are from the desktop app. The browser demo is the earlier English build, so it looks different.", "The browser demo keeps its data in your own browser, and the data is made up.", "The real product is an Electron desktop app with a local SQLite database and daily backups.", "Arabic interface (RTL); patients cannot book online, staff book every appointment."],
       },
     ],
   },
@@ -339,18 +339,18 @@ const projectsData = {
         category    : "الرعاية الصحية",
         status      : "ديمو متاح",
         image       : dentalCard,
-        description : "تطبيق لعيادة الأسنان: سجلات المرضى والمواعيد وخطط العلاج والفواتير والمخزون. مبني كتطبيق Electron للكمبيوتر، ومعاه ديمو في المتصفح تقدر تجربه دلوقتي.",
-        fullDescription: "نظام إدارة عيادة أسنان مبني بـ React وTypeScript وMaterial UI. المنتج الأساسي تطبيق Electron للكمبيوتر بيحفظ بياناته في قاعدة SQLite محلية (sql.js). الطاقم بيدير المرضى والتاريخ الطبي والملاحظات الإكلينيكية والمرفقات، ويحجز المواعيد في تقويم يومي وأسبوعي وشهري، ويخطط العلاج على مخطط الأسنان، ويصدر فواتير بمدفوعات، ويتابع المستلزمات، ويطلع تقارير PDF أو CSV. الديمو المباشر بيشغل نفس الخدمات والشاشات في المتصفح ببيانات وهمية.",
-        shortDescription: "تطبيق عيادة أسنان: مرضى ومواعيد وخطط علاج وفواتير ومخزون وتقارير. جرّب الديمو في المتصفح.",
-        features: ["سجلات مرضى مع تاريخ طبي وملاحظات إكلينيكية ومرفقات.", "تقويم مواعيد (يومي وأسبوعي وشهري) بيرفض الحجز المزدوج، مع تذكيرات.", "خطط علاج مع مخطط أسنان ومتابعة الحالة.", "فواتير بدفع جزئي وخصومات وتصدير PDF.", "مخزون مع تنبيهات نقص وسجل حركة.", "تقارير (يومي، إيرادات، سجل زيارات، مخزون) بتصدير PDF أو CSV.", "مستخدمين بصلاحيات: مدير، طبيب، موظف استقبال."],
-        impact: ["الاختبارات: 198 اختبار ناجح في 23 مجموعة (Jest وfast-check) على فرع web-demo.", "الديمو المباشر نسخة متصفح: البيانات وهمية ومحفوظة في متصفحك أنت بس، فكل زائر له نسخته.", "تطبيق الكمبيوتر بيعمل نسخ احتياطي يومي تلقائي، لكن ديمو المتصفح لا.", "الواجهة بالإنجليزية فقط. المرضى مش بيحجزوا أونلاين، الحجز بيتم من الطاقم.", "الديمو على استضافة مجانية، فأول تحميل ممكن يبطأ."],
+        description : "تطبيق عيادة أسنان عربي أولًا لسجلات المرضى والمواعيد وخطط العلاج والفواتير والمخزون، بمظهر أخضر. مبني كتطبيق Electron للكمبيوتر، ومعاه ديمو في المتصفح تقدر تجربه دلوقتي.",
+        fullDescription: "نظام إدارة عيادة أسنان مبني بـ React وTypeScript وMaterial UI، بواجهة عربية كاملة من اليمين لليسار بمظهر أخضر. المنتج الأساسي تطبيق Electron للكمبيوتر بيحفظ بياناته في قاعدة SQLite محلية (sql.js). الطاقم بيدير المرضى والتاريخ الطبي والملاحظات الإكلينيكية والمرفقات، ويحجز المواعيد في تقويم يومي وأسبوعي وشهري، ويخطط العلاج على مخطط الأسنان، ويصدر فواتير بمدفوعات، ويتابع المستلزمات، ويطلع تقارير PDF أو CSV. ديمو المتصفح بيشغل نفس الخدمات والشاشات ببيانات وهمية، في النسخة الإنجليزية الأقدم.",
+        shortDescription: "تطبيق عيادة أسنان عربي: مرضى ومواعيد وخطط علاج وفواتير ومخزون وتقارير. جرّب الديمو في المتصفح.",
+        features: ["سجلات مرضى مع تاريخ طبي وملاحظات إكلينيكية ومرفقات.", "تقويم مواعيد (يومي وأسبوعي وشهري) بيرفض الحجز المزدوج، مع تذكيرات.", "خطط علاج مع مخطط أسنان ومتابعة الحالة.", "فواتير بدفع جزئي وخصومات وتصدير PDF.", "مخزون مع تنبيهات نقص وسجل حركة.", "تقارير (يومي، إيرادات، سجل زيارات، مخزون) بتصدير PDF أو CSV.", "مستخدمين بصلاحيات: مدير، طبيب، موظف استقبال.", "واجهة عربية كاملة من اليمين لليسار بمظهر أخضر."],
+        impact: ["الاختبارات: 198 اختبار ناجح في 23 مجموعة (Jest وfast-check) على فرع web-demo.", "ديمو المتصفح نسخة متصفح: البيانات وهمية ومحفوظة في متصفحك أنت بس، فكل زائر له نسخته.", "تطبيق الكمبيوتر بيعمل نسخ احتياطي يومي تلقائي، لكن ديمو المتصفح لا.", "الواجهة عربية (RTL). المرضى مش بيحجزوا أونلاين، الحجز بيتم من الطاقم.", "الديمو على استضافة مجانية، فأول تحميل ممكن يبطأ."],
         tech     : ["React", "TypeScript", "Material UI", "Electron", "SQLite (sql.js)", "PDFKit", "Jest"],
         demoLink : "https://dental-clinic-demo-ten.vercel.app/",
         codeLink : "https://github.com/osama-kamal/dental-clinic-management/tree/web-demo",
-        images   : [dental1, dental2, dental3],
+        images   : [dentalGreenDashboard, dentalGreenPatient, dentalGreenChart, dentalGreenSignin],
         slug     : "dental-clinic",
         video    : "/videos/dental-demo.mp4",
-        honest   : ["النسخة الحية ديمو في المتصفح: البيانات وهمية وبتتحفظ في متصفحك بس.", "المنتج الحقيقي تطبيق ديسكتوب Electron بقاعدة بيانات SQLite محلية ونسخ احتياطي يومي.", "الواجهة إنجليزي بس، والمريض ما يقدرش يحجز أونلاين؛ الموظفين هما اللي بيحجزوا."],
+        honest   : ["الصور من تطبيق الكمبيوتر. ديمو المتصفح لسه النسخة الإنجليزية الأقدم، فشكله مختلف.", "ديمو المتصفح بيحفظ البيانات في متصفحك أنت، والبيانات وهمية.", "المنتج الحقيقي تطبيق ديسكتوب Electron بقاعدة بيانات SQLite محلية ونسخ احتياطي يومي.", "واجهة عربية (RTL)، والمريض ما يقدرش يحجز أونلاين؛ الموظفين هما اللي بيحجزوا."],
       },
     ],
   },
