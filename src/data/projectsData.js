@@ -53,7 +53,7 @@ const projectsData = {
         shortTitle  : "Vendbase",
         period      : "06/2026 – 11/2026",
         category    : "SaaS / E-Commerce",
-        status      : "In development",
+        status      : "Live Demo",
         image       : ecomCard,
         description : "A multi-tenant e-commerce platform. Each vendor gets an isolated storefront, product catalogue, orders and analytics from one deployment.",
         fullDescription: "Vendbase serves many vendors from one codebase. A store is resolved on every request from the hostname or the /s/:slug path, every query is scoped to that store, and cross-tenant access is blocked by a JWT guard and covered by an isolation test suite. Vendors sign up through onboarding that creates the store and owner account together. Checkout totals (subtotal, discount, shipping, tax) are computed in one place on the server, and refunds are prorated by a matching engine. Vendors are billed on subscription plans, and a platform super-admin can manage tenants.",
