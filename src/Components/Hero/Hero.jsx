@@ -109,12 +109,11 @@ export default function Hero() {
               <i className="fas fa-file-arrow-down"></i>
               {language === "en" ? "Download CV" : "تحميل السيرة"}
             </a>
+            <a href="#freelance" className="pf-btn-outline" {...tapProps("freelance")}>
+              <i className="fas fa-briefcase"></i>
+              {language === "en" ? "Freelance and client work" : "شغل حر مع العملاء"}
+            </a>
           </div>
-
-          <a href="#freelance" className="pf-hero-quiet-link" {...tapProps("freelance")}>
-            <i className="fas fa-arrow-down"></i>
-            {language === "en" ? "Freelance and client work" : "شغل حر مع العملاء"}
-          </a>
 
           <div className="pf-stats-row">
             <div className="pf-stat">

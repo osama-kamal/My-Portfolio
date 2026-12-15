@@ -143,19 +143,27 @@
   .pf-stat-divider { height: 30px; }
 }
 
-/* Quiet shortcut to the freelance section: a text link, not a third button, so
-   it never competes with the two primary actions above it. */
-.pf-hero-quiet-link {
-    display: inline-flex; align-items: center; gap: 7px;
-    margin-top: 14px; font-size: 0.86rem; font-weight: 600;
-    color: var(--gray); text-decoration: none;
-    border-bottom: 1px solid transparent; padding-bottom: 2px;
-    transition: color 0.25s ease, border-color 0.25s ease;
+/* Third hero action: outlined, so it is clearly a button but never competes
+   with the filled primary one. */
+.pf-btn-outline {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 15px 28px; border-radius: 50px;
+    border: 1px solid rgba(var(--primary-rgb), 0.55);
+    color: var(--primary); background: transparent; text-decoration: none;
+    font-weight: 700; font-size: 1rem; touch-action: manipulation;
+    transition: all 0.35s ease;
 }
-.pf-hero-quiet-link i { font-size: 0.72rem; color: var(--primary); }
 @media (hover: hover) and (pointer: fine) {
-  .pf-hero-quiet-link:hover { color: var(--white); border-bottom-color: var(--primary); }
+  .pf-btn-outline:hover { border-color: var(--primary); background: rgba(var(--primary-rgb), 0.10); color: var(--white); transform: translateY(-3px); }
 }
+
+/* Phones: the two primary actions share one row, the outlined one gets its own
+   full-width row underneath, so the stats stay on the first screen. */
 @media (max-width: 768px) {
-  .pf-hero-quiet-link { display: flex; justify-content: center; margin-left: auto; margin-right: auto; }
+  .pf-hero-actions {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    margin-bottom: 32px; width: 100%;
+  }
+  .pf-hero-actions > a { width: 100%; padding: 13px 14px; font-size: 0.9rem; }
+  .pf-hero-actions > .pf-btn-outline { grid-column: 1 / -1; }
 }
