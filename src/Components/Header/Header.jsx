@@ -48,7 +48,6 @@ export default function Header() {
     { key: "about", path: "/about" },
     { key: "freelance", path: "#freelance", anchor: true },
     { key: "projects", path: "/projects" },
-    { key: "contact", path: "/contact" },
   ];
   const isActiveLink = (path) => location.pathname === path;
 

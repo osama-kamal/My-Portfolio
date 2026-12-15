@@ -125,3 +125,51 @@
 @media (max-width: 768px) {
   .skills-card { margin-bottom: 18px; }
 }
+
+/* Tool lists: grouped chips instead of self-assigned percentage bars */
+.skill-chip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1px solid var(--glass-border, rgba(0,0,0,0.12));
+}
+
+.light-mode .skill-chip { background: #F7F4EE; color: #334155; }
+.dark-mode .skill-chip { background: rgba(255,255,255,0.05); color: #E2E8F0; }
+
+.skill-chip-icon { color: var(--primary); font-size: 0.9rem; }
+
+[dir="rtl"] .skill-chip-list { direction: rtl; }
+
+/* Section heading: the code mark is a single LTR unit placed at the start of
+   the line, so it reads the same in Arabic and English instead of drifting
+   behind the Arabic title. */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.section-mark {
+  display: inline-flex;
+  direction: ltr;
+  unicode-bidi: isolate;
+  color: var(--primary);
+  font-size: 0.78em;
+  line-height: 1;
+}
+.section-title-text { display: inline-block; }

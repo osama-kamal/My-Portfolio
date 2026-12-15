@@ -20,13 +20,12 @@ export default function Hero() {
       title3: "Applications",
       desc: "Full-stack web apps and management systems built with the MERN stack, with live demos and honest notes on what works.",
       cta1: "Explore My Work",
-      ctaFreelance: "Freelance Work",
-      cta2: "View My Work",
       name: "Osama Kamal",
       role: "MERN Stack Developer",
       stat1: "Projects",
-      stat2: "Users Served",
-      stat3: "Years Experience",
+      stat2: "Live Demos",
+      stat3: "Technologies",
+      stat4: "Graduate",
     },
     ar: {
       eyebrow: "أسامة كمال — مطور MERN",
@@ -35,13 +34,12 @@ export default function Hero() {
       title3: "عملية",
       desc: "تطبيقات ويب متكاملة وأنظمة إدارة باستخدام MERN Stack، مع عروض حية وملاحظات صريحة عما يعمل.",
       cta1: "استكشف أعمالي",
-      ctaFreelance: "شغل حر",
-      cta2: "عرض أعمالي",
       name: "أسامة كمال",
       role: "مطور MERN",
       stat1: "مشروع",
-      stat2: "مستخدم",
-      stat3: "سنوات خبرة",
+      stat2: "عرض حي",
+      stat3: "تقنية",
+      stat4: "خريج",
     },
   };
   const t = texts[language];
@@ -103,10 +101,6 @@ export default function Hero() {
           <p>{t.desc}</p>
 
           <div className="pf-hero-actions">
-            <a href="#freelance" className="btn-main" {...tapProps("freelance")}>
-              <i className="fas fa-briefcase"></i>
-              {t.ctaFreelance}
-            </a>
             <a href="#portfolio" className="btn-main" {...tapProps("portfolio")}>
               <i className="fas fa-rocket"></i>
               {t.cta1}
@@ -115,19 +109,27 @@ export default function Hero() {
               <i className="fas fa-file-arrow-down"></i>
               {language === "en" ? "Download CV" : "تحميل السيرة"}
             </a>
+            <a href="#freelance" className="pf-btn-outline" {...tapProps("freelance")}>
+              <i className="fas fa-briefcase"></i>
+              {language === "en" ? "Freelance work" : "شغل حر"}
+            </a>
           </div>
 
           <div className="pf-stats-row">
             <div className="pf-stat">
-              <strong>3</strong><span>{language === "en" ? "Live Demos" : "عروض حية"}</span>
+              <strong>5</strong><span>{t.stat1}</span>
             </div>
             <div className="pf-stat-divider"></div>
             <div className="pf-stat">
-              <strong>2+</strong><span>{language === "en" ? "Years Experience" : "سنوات خبرة"}</span>
+              <strong>4</strong><span>{t.stat2}</span>
             </div>
             <div className="pf-stat-divider"></div>
             <div className="pf-stat">
-              <strong>12</strong><span>{language === "en" ? "Technologies" : "تقنية"}</span>
+              <strong>13</strong><span>{t.stat3}</span>
+            </div>
+            <div className="pf-stat-divider"></div>
+            <div className="pf-stat">
+              <strong>2026</strong><span>{t.stat4}</span>
             </div>
           </div>
 

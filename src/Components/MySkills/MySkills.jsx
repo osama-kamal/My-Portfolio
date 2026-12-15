@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Container, Row, Col, Card, ProgressBar } from 'react-bootstrap';
+import { Container, Row, Col, Card } from 'react-bootstrap';
 import './MySkills.css';
 import { useMode } from '../../Utils/Context/ModeContext';
 import { useLanguage } from '../../Utils/Context/LanguageContext';
@@ -57,18 +57,19 @@ const MySkills = () => {
       softTitle: "Soft Skills",
       languagesTitle: "Languages",
       technicalSkills: [
-        { name: "React.js", level: 90, icon: "fab fa-react", category: "Frontend" },
-        { name: "Node.js", level: 85, icon: "fab fa-node-js", category: "Backend" },
-        { name: "Express.js", level: 85, icon: "fas fa-server", category: "Backend" },
-        { name: "MongoDB", level: 80, icon: "fas fa-database", category: "Database" },
-        { name: "HTML5/CSS3", level: 95, icon: "fab fa-html5", category: "Frontend" },
-        { name: "JavaScript (ES6+)", level: 90, icon: "fab fa-js-square", category: "Language" },
-        { name: "TypeScript", level: 75, icon: "fas fa-code", category: "Language" },
-        { name: "PostgreSQL", level: 70, icon: "fas fa-database", category: "Database" },
-        { name: "Tailwind CSS", level: 85, icon: "fas fa-paint-brush", category: "Frontend" },
-        { name: "RESTful APIs", level: 85, icon: "fas fa-exchange-alt", category: "Backend" },
-        { name: "Git/GitHub", level: 80, icon: "fab fa-git-alt", category: "Tools" },
-        { name: "Docker", level: 65, icon: "fab fa-docker", category: "DevOps" }
+        { name: "React.js", icon: "fab fa-react", category: "Frontend" },
+        { name: "Next.js", icon: "fas fa-bolt", category: "Frontend" },
+        { name: "Node.js", icon: "fab fa-node-js", category: "Backend" },
+        { name: "Express.js", icon: "fas fa-server", category: "Backend" },
+        { name: "MongoDB", icon: "fas fa-database", category: "Database" },
+        { name: "HTML5/CSS3", icon: "fab fa-html5", category: "Frontend" },
+        { name: "JavaScript (ES6+)", icon: "fab fa-js-square", category: "Language" },
+        { name: "TypeScript", icon: "fas fa-code", category: "Language" },
+        { name: "PostgreSQL", icon: "fas fa-database", category: "Database" },
+        { name: "Tailwind CSS", icon: "fas fa-paint-brush", category: "Frontend" },
+        { name: "RESTful APIs", icon: "fas fa-exchange-alt", category: "Backend" },
+        { name: "Git/GitHub", icon: "fab fa-git-alt", category: "Tools" },
+        { name: "Docker", icon: "fab fa-docker", category: "DevOps" }
       ],
       softSkills: [
         { name: "Problem-solving & Debugging", icon: "fas fa-lightbulb" },
@@ -81,8 +82,8 @@ const MySkills = () => {
        
       ],
       languages: [
-        { name: "Arabic", level: 100, proficiency: "(Native)", flag: "🇪🇬" },
-        { name: "English", level: 70, proficiency: "(Intermediate)", flag: "🇬🇧" },
+        { name: "Arabic", proficiency: "(Native)", flag: "🇪🇬" },
+        { name: "English", proficiency: "(Intermediate)", flag: "🇬🇧" },
         
       ]
     },
@@ -92,18 +93,19 @@ const MySkills = () => {
       softTitle: "المهارات الناعمة",
       languagesTitle: "اللغات",
       technicalSkills: [
-        { name: "React.js", level: 90, icon: "fab fa-react", category: "الواجهة الأمامية" },
-        { name: "Node.js", level: 85, icon: "fab fa-node-js", category: "الخادم" },
-        { name: "Express.js", level: 85, icon: "fas fa-server", category: "الخادم" },
-        { name: "MongoDB", level: 80, icon: "fas fa-database", category: "قاعدة البيانات" },
-        { name: "HTML5/CSS3", level: 95, icon: "fab fa-html5", category: "الواجهة الأمامية" },
-        { name: "JavaScript (ES6+)", level: 90, icon: "fab fa-js-square", category: "لغة برمجة" },
-        { name: "TypeScript", level: 75, icon: "fas fa-code", category: "لغة برمجة" },
-        { name: "PostgreSQL", level: 70, icon: "fas fa-database", category: "قاعدة البيانات" },
-        { name: "Tailwind CSS", level: 85, icon: "fas fa-paint-brush", category: "الواجهة الأمامية" },
-        { name: "RESTful APIs", level: 85, icon: "fas fa-exchange-alt", category: "الخادم" },
-        { name: "Git/GitHub", level: 80, icon: "fab fa-git-alt", category: "أدوات" },
-        { name: "Docker", level: 65, icon: "fab fa-docker", category: "DevOps" }
+        { name: "React.js", icon: "fab fa-react", category: "الواجهة الأمامية" },
+        { name: "Next.js", icon: "fas fa-bolt", category: "الواجهة الأمامية" },
+        { name: "Node.js", icon: "fab fa-node-js", category: "الخادم" },
+        { name: "Express.js", icon: "fas fa-server", category: "الخادم" },
+        { name: "MongoDB", icon: "fas fa-database", category: "قاعدة البيانات" },
+        { name: "HTML5/CSS3", icon: "fab fa-html5", category: "الواجهة الأمامية" },
+        { name: "JavaScript (ES6+)", icon: "fab fa-js-square", category: "لغة برمجة" },
+        { name: "TypeScript", icon: "fas fa-code", category: "لغة برمجة" },
+        { name: "PostgreSQL", icon: "fas fa-database", category: "قاعدة البيانات" },
+        { name: "Tailwind CSS", icon: "fas fa-paint-brush", category: "الواجهة الأمامية" },
+        { name: "RESTful APIs", icon: "fas fa-exchange-alt", category: "الخادم" },
+        { name: "Git/GitHub", icon: "fab fa-git-alt", category: "أدوات" },
+        { name: "Docker", icon: "fab fa-docker", category: "DevOps" }
       ],
       softSkills: [
         { name: "حل المشكلات والتصحيح", icon: "fas fa-lightbulb" },
@@ -116,8 +118,8 @@ const MySkills = () => {
         { name: "المنهجية المرنة", icon: "fas fa-sync-alt" }
       ],
       languages: [
-        { name: "العربية", level: 100, proficiency: "(اللغة الأم)", flag: "🇪🇬" },
-        { name: "الإنجليزية", level: 70, proficiency: "(متوسط)", flag: "🇬🇧" },
+        { name: "العربية", proficiency: "(اللغة الأم)", flag: "🇪🇬" },
+        { name: "الإنجليزية", proficiency: "(متوسط)", flag: "🇬🇧" },
       ]
     }
   };
@@ -134,13 +136,6 @@ const MySkills = () => {
     return acc;
   }, {});
 
-  const getSkillLevelColor = (level) => {
-    if (level >= 90) return 'skill-expert';
-    if (level >= 75) return 'skill-advanced';
-    if (level >= 60) return 'skill-intermediate';
-    return 'skill-beginner';
-  };
-
   return (
     <section 
       id="skills" 
@@ -152,8 +147,10 @@ const MySkills = () => {
         <Row>
           <Col lg={12} className="text-center mb-5">
             <h2 className="section-title fade-in">
-              <i className="fas fa-code me-3"></i>
-              {data.title}
+              <span className="section-mark" dir="ltr" aria-hidden="true">
+                <i className="fas fa-code"></i>
+              </span>
+              <span className="section-title-text">{data.title}</span>
             </h2>
             <div className="title-underline"></div>
           </Col>
@@ -177,29 +174,14 @@ const MySkills = () => {
                           <i className="fas fa-tag me-2"></i>
                           {category}
                         </h6>
-                        {skills.map((skill, index) => (
-                          <div key={index} className="skill-item mb-3">
-                            <div className="skill-header d-flex justify-content-between align-items-center">
-                              <div className="skill-name">
-                                <i className={`${skill.icon} me-2 skill-icon`}></i>
-                                <span>{skill.name}</span>
-                              </div>
-                              <span className={`skill-percentage ${getSkillLevelColor(skill.level)}`}>
-                                {skill.level}%
-                              </span>
-                            </div>
-                            <div className="progress skill-progress mt-2">
-                              <div 
-                                className={`progress-bar ${getSkillLevelColor(skill.level)}`}
-                                role="progressbar"
-                                style={{ width: '0%' }}
-                                aria-valuenow={skill.level}
-                                aria-valuemin="0"
-                                aria-valuemax="100"
-                              ></div>
-                            </div>
-                          </div>
-                        ))}
+                        <ul className="skill-chip-list">
+                          {skills.map((skill) => (
+                            <li key={skill.name} className="skill-chip">
+                              <i className={`${skill.icon} skill-chip-icon`}></i>
+                              <span>{skill.name}</span>
+                            </li>
+                          ))}
+                        </ul>
                       </div>
                     </Col>
                   ))}
@@ -247,19 +229,6 @@ const MySkills = () => {
                         <span>{lang.name}</span>
                         <small className="proficiency ms-2">{lang.proficiency}</small>
                       </div>
-                      <span className={`skill-percentage ${getSkillLevelColor(lang.level)}`}>
-                        {lang.level}%
-                      </span>
-                    </div>
-                    <div className="progress skill-progress mt-2">
-                      <div 
-                        className={`progress-bar ${getSkillLevelColor(lang.level)}`}
-                        role="progressbar"
-                        style={{ width: '0%' }}
-                        aria-valuenow={lang.level}
-                        aria-valuemin="0"
-                        aria-valuemax="100"
-                      ></div>
                     </div>
                   </div>
                 ))}
@@ -276,37 +245,37 @@ const MySkills = () => {
                 <Row className="text-center">
                   <Col md={3} className="mb-3">
                     <div className="stat-item">
-                      <i className="fas fa-code stat-icon"></i>
-                      <h3 className="stat-number">10</h3>
-                      <p className="stat-label">
-                        {language === 'ar' ? 'تقنية متقنة' : 'Technologies Mastered'}
-                      </p>
-                    </div>
-                  </Col>
-                  <Col md={3} className="mb-3">
-                    <div className="stat-item">
                       <i className="fas fa-project-diagram stat-icon"></i>
-                      <h3 className="stat-number">10</h3>
+                      <h3 className="stat-number">5</h3>
                       <p className="stat-label">
-                        {language === 'ar' ? 'مشروع مكتمل' : 'Projects Completed'}
-                      </p>
-                    </div>
-                  </Col>
-                  <Col md={3} className="mb-3">
-                    <div className="stat-item">
-                      <i className="fas fa-clock stat-icon"></i>
-                      <h3 className="stat-number">2+</h3>
-                      <p className="stat-label">
-                        {language === 'ar' ? 'سنوات خبرة' : 'Years Experience'}
+                        {language === 'ar' ? 'مشروع' : 'Projects'}
                       </p>
                     </div>
                   </Col>
                   <Col md={3} className="mb-3">
                     <div className="stat-item">
                       <i className="fas fa-globe stat-icon"></i>
-                      <h3 className="stat-number">2</h3>
+                      <h3 className="stat-number">4</h3>
                       <p className="stat-label">
-                        {language === 'ar' ? 'لغات متحدثة' : 'Languages Spoken'}
+                        {language === 'ar' ? 'عرض حي' : 'Live Demos'}
+                      </p>
+                    </div>
+                  </Col>
+                  <Col md={3} className="mb-3">
+                    <div className="stat-item">
+                      <i className="fas fa-code stat-icon"></i>
+                      <h3 className="stat-number">13</h3>
+                      <p className="stat-label">
+                        {language === 'ar' ? 'تقنية' : 'Technologies'}
+                      </p>
+                    </div>
+                  </Col>
+                  <Col md={3} className="mb-3">
+                    <div className="stat-item">
+                      <i className="fas fa-graduation-cap stat-icon"></i>
+                      <h3 className="stat-number">2026</h3>
+                      <p className="stat-label">
+                        {language === 'ar' ? 'خريج' : 'Graduate'}
                       </p>
                     </div>
                   </Col>
