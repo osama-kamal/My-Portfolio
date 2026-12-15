@@ -100,7 +100,7 @@ const ContactMe = () => {
       sending: "Sending...",
       success: "Your message has been sent successfully!",
       contactInfo: "Contact Info",
-      location: "Cairo, Egypt",
+      location: "Beheira, Egypt",
       phone: "+201033928114",
       emailAddress: "osamahamroush9@gmail.com"
     },
