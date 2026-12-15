@@ -40,7 +40,7 @@ const AboutMe = () => {
       education: "Education",
       contactInfo: {
         email: "osamahamroush9@gmail.com",
-        location: "Cairo, Egypt",
+        location: "Beheira, Egypt",
         phone: "+201033928114",
       },
       bio: "I'm Osama Kamal, a software developer and 2026 Computer Science graduate of Menoufia National University, where I specialized in Internet of Things (IoT) and Big Data Analysis. I build full-stack web applications with the MERN stack. My recent work includes a dental clinic app, a multi-tenant e-commerce platform and a pharmacy management system, each with a live demo and honest notes on what works and what doesn't.",
@@ -48,7 +48,7 @@ const AboutMe = () => {
         degree: "Faculty of Computer Science",
         university: "Menoufia National University",
         period: "2022 – 2026",
-        location: "Cairo, Egypt",
+        location: "Beheira, Egypt",
         description:
           "Graduated in Computer Science with a focus on IoT and Big Data Analysis, with practical skills in web development, smart systems integration, and data-driven solution design.",
       },
@@ -56,27 +56,27 @@ const AboutMe = () => {
       certs: [
         {
           name: "Web Development using React — Information Technology Institute (ITI) • 2026",
-          link: "https://www.linkedin.com/posts/osama-hamroush_iti-creativa-reactjs-share-7516129118128660481-WuqQ/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7516129119651299328&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEmT30kBOEdKh2gFtnajZgc5gIKwl6pCbTU",
+          link: "https://www.linkedin.com/posts/osama-hamroush_iti-creativa-reactjs-share-7516129118128660481-WuqQ/",
         },
         {
           name: "Backend Web Development (Node.js) — Maharah Tech • 2025",
-          link: "https://www.linkedin.com/posts/osama-hamroush_nodejs-restful-web-services-using-express-activity-7390300441047289857-Cq8V?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAEmT30kBOEdKh2gFtnajZgc5gIKwl6pCbTU&utm_campaign=copy_link",
+          link: "https://www.linkedin.com/posts/osama-hamroush_nodejs-restful-web-services-using-express-activity-7390300441047289857-Cq8V",
         },
         {
           name: "Frontend Development — Digital Egypt Pioneers Initiative (DEPI) • 2024",
-          link: "https://www.linkedin.com/posts/osama-hamroush_digitalegypt-frontenddevelopment-softwaredevelopment-activity-7290795803021877248-1GCK?utm_source=social_share_video_v2&utm_medium=android_app&rcm=ACoAAEmT30kBOEdKh2gFtnajZgc5gIKwl6pCbTU&utm_campaign=copy_link",
+          link: "https://www.linkedin.com/posts/osama-hamroush_digitalegypt-frontenddevelopment-softwaredevelopment-activity-7290795803021877248-1GCK",
         },
       ],
     },
     ar: {
-      title: "عنى",
-      name: "اسامه كمال",
+      title: "عنّي",
+      name: "أسامة كمال",
       jobTitle: "مطور ويب MERN-Stack",
       professionalProfile: "الملف المهني",
       education: "التعليم",
       contactInfo: {
         email: "osamahamroush9@gmail.com",
-        location: "القاهره، مصر",
+        location: "البحيرة، مصر",
         phone: "+201033928114",
       },
       bio: "أنا أسامة كمال، مطور برمجيات وخريج علوم الحاسب عام 2026 من جامعة المنوفية الأهلية، تخصصت في إنترنت الأشياء (IoT) وتحليل البيانات الضخمة. أبني تطبيقات ويب متكاملة باستخدام MERN Stack. من أعمالي الأخيرة تطبيق لإدارة عيادة أسنان، ومنصة تجارة إلكترونية متعددة المتاجر، ونظام إدارة صيدلية، ولكل منها عرض حي وملاحظات صريحة عما يعمل وما لا يعمل.",
@@ -84,7 +84,7 @@ const AboutMe = () => {
         degree: "كلية علوم الحاسب",
         university: "جامعة المنوفية الأهلية",
         period: "2022 – 2026",
-        location: "القاهره، مصر",
+        location: "البحيرة، مصر",
         description:
           "خريج علوم الحاسب مع التركيز على إنترنت الأشياء وتحليل البيانات الضخمة، ولدي مهارات عملية في تطوير الويب، وتكامل الأنظمة الذكية، وتصميم الحلول القائمة على البيانات.",
       },
@@ -92,15 +92,15 @@ const AboutMe = () => {
       certs: [
         {
           name: "Web Development using React — Information Technology Institute (ITI) • 2026",
-          link: "https://www.linkedin.com/posts/osama-hamroush_iti-creativa-reactjs-share-7516129118128660481-WuqQ/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7516129119651299328&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEmT30kBOEdKh2gFtnajZgc5gIKwl6pCbTU",
+          link: "https://www.linkedin.com/posts/osama-hamroush_iti-creativa-reactjs-share-7516129118128660481-WuqQ/",
         },
         {
           name: "Backend Web Development (Node.js) — Maharah Tech • 2025",
-          link: "https://www.linkedin.com/posts/osama-hamroush_nodejs-restful-web-services-using-express-activity-7390300441047289857-Cq8V?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAEmT30kBOEdKh2gFtnajZgc5gIKwl6pCbTU&utm_campaign=copy_link",
+          link: "https://www.linkedin.com/posts/osama-hamroush_nodejs-restful-web-services-using-express-activity-7390300441047289857-Cq8V",
         },
         {
           name: "Frontend Development — Digital Egypt Pioneers Initiative (DEPI) • 2024",
-          link: "https://www.linkedin.com/posts/osama-hamroush_digitalegypt-frontenddevelopment-softwaredevelopment-activity-7290795803021877248-1GCK?utm_source=social_share_video_v2&utm_medium=android_app&rcm=ACoAAEmT30kBOEdKh2gFtnajZgc5gIKwl6pCbTU&utm_campaign=copy_link",
+          link: "https://www.linkedin.com/posts/osama-hamroush_digitalegypt-frontenddevelopment-softwaredevelopment-activity-7290795803021877248-1GCK",
         },
       ],
     },
@@ -155,7 +155,8 @@ const AboutMe = () => {
                     {data.contactInfo.location}
                   </p>
                   <p>
-                    <FaPhone className="me-2" /> {data.contactInfo.phone}
+                    <FaPhone className="me-2" />{" "}
+                    <span dir="ltr">{data.contactInfo.phone}</span>
                   </p>
                 </div>
 
@@ -197,8 +198,7 @@ const AboutMe = () => {
                       </span>
                     </div>
                     <p className="text-primary">
-                      {data.educationDetails.university},{" "}
-                      {data.educationDetails.location}
+                      {data.educationDetails.university}
                     </p>
                     <p>{data.educationDetails.description}</p>
                   </div>
