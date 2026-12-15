@@ -111,6 +111,11 @@ export default function Hero() {
             </a>
           </div>
 
+          <a href="#freelance" className="pf-hero-quiet-link" {...tapProps("freelance")}>
+            <i className="fas fa-arrow-down"></i>
+            {language === "en" ? "Freelance and client work" : "شغل حر مع العملاء"}
+          </a>
+
           <div className="pf-stats-row">
             <div className="pf-stat">
               <strong>5</strong><span>{t.stat1}</span>

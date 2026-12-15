@@ -142,3 +142,20 @@
   .pf-stat span { font-size: 0.68rem; }
   .pf-stat-divider { height: 30px; }
 }
+
+/* Quiet shortcut to the freelance section: a text link, not a third button, so
+   it never competes with the two primary actions above it. */
+.pf-hero-quiet-link {
+    display: inline-flex; align-items: center; gap: 7px;
+    margin-top: 14px; font-size: 0.86rem; font-weight: 600;
+    color: var(--gray); text-decoration: none;
+    border-bottom: 1px solid transparent; padding-bottom: 2px;
+    transition: color 0.25s ease, border-color 0.25s ease;
+}
+.pf-hero-quiet-link i { font-size: 0.72rem; color: var(--primary); }
+@media (hover: hover) and (pointer: fine) {
+  .pf-hero-quiet-link:hover { color: var(--white); border-bottom-color: var(--primary); }
+}
+@media (max-width: 768px) {
+  .pf-hero-quiet-link { display: flex; justify-content: center; margin-left: auto; margin-right: auto; }
+}
