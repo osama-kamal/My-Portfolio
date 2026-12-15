@@ -135,3 +135,10 @@
     .pf-hero-actions { justify-content: center; }
     .pf-hero-text h1 { letter-spacing: -1px; }
 }
+
+@media (max-width: 768px) {
+  .pf-stat strong { font-size: 1.35rem; }
+  .pf-stats-row { gap: 14px; padding: 14px 16px; }
+  .pf-stat span { font-size: 0.68rem; }
+  .pf-stat-divider { height: 30px; }
+}
