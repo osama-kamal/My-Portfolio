@@ -46,10 +46,10 @@
 }
 @keyframes shimmer { from{background-position:0% center} to{background-position:200% center} }
 .pf-hero-text > p { font-size: 1.1rem; color: var(--gray); line-height: 1.85; max-width: 480px; margin-bottom: 36px; }
-.pf-hero-actions { display: flex; gap: 12px; margin-bottom: 48px; flex-wrap: wrap; align-items: center; }
+.pf-hero-actions { display: flex; gap: 10px; margin-bottom: 48px; flex-wrap: wrap; align-items: center; }
 .btn-main {
     display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-    color: #000; padding: 15px 26px; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 0.95rem; white-space: nowrap;
+    color: #000; padding: 14px 22px; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 0.9rem; white-space: nowrap;
     transition: all 0.4s cubic-bezier(0.165,0.84,0.44,1); box-shadow: 0 8px 25px rgba(var(--primary-rgb),0.35), inset 0 1px 0 rgba(255,255,255,0.25);
     border: none; cursor: pointer; touch-action: manipulation;
 }
@@ -60,8 +60,8 @@
   
 }
 .pf-btn-ghost {
-    display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 50px;
-    border: 1px solid var(--glass-border); color: var(--white); text-decoration: none; font-weight: 700; font-size: 0.95rem; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 8px; padding: 13px 18px; border-radius: 50px;
+    border: 1px solid var(--glass-border); color: var(--white); text-decoration: none; font-weight: 700; font-size: 0.9rem; white-space: nowrap;
     transition: all 0.35s ease; background: var(--glass); backdrop-filter: blur(10px);
 }
 @media (hover: hover) and (pointer: fine) {
@@ -146,11 +146,11 @@
 /* Third hero action: outlined, so it is clearly a button but never competes
    with the filled primary one. */
 .pf-btn-outline {
-    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    padding: 14px 22px; border-radius: 50px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 18px; border-radius: 50px;
     border: 1px solid rgba(var(--primary-rgb), 0.55);
     color: var(--primary); background: transparent; text-decoration: none;
-    font-weight: 700; font-size: 0.95rem; white-space: nowrap; touch-action: manipulation;
+    font-weight: 700; font-size: 0.9rem; white-space: nowrap; touch-action: manipulation;
     transition: all 0.35s ease;
 }
 @media (hover: hover) and (pointer: fine) {
