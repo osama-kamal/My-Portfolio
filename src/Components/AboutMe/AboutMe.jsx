@@ -40,7 +40,7 @@ const AboutMe = () => {
       education: "Education",
       contactInfo: {
         email: "osamahamroush9@gmail.com",
-        location: "Beheira, Egypt",
+        location: "Cairo, Egypt",
         phone: "+201033928114",
       },
       bio: "I'm Osama Kamal, a software developer and 2026 Computer Science graduate of Menoufia National University, where I specialized in Internet of Things (IoT) and Big Data Analysis. I build full-stack web applications with the MERN stack. My recent work includes a dental clinic app, a multi-tenant e-commerce platform and a pharmacy management system, each with a live demo and honest notes on what works and what doesn't.",
@@ -48,7 +48,7 @@ const AboutMe = () => {
         degree: "Faculty of Computer Science",
         university: "Menoufia National University",
         period: "2022 – 2026",
-        location: "Beheira, Egypt",
+        location: "Cairo, Egypt",
         description:
           "Graduated in Computer Science with a focus on IoT and Big Data Analysis, with practical skills in web development, smart systems integration, and data-driven solution design.",
       },
@@ -76,7 +76,7 @@ const AboutMe = () => {
       education: "التعليم",
       contactInfo: {
         email: "osamahamroush9@gmail.com",
-        location: "البحيرة، مصر",
+        location: "القاهرة، مصر",
         phone: "+201033928114",
       },
       bio: "أنا أسامة كمال، مطور برمجيات وخريج علوم الحاسب عام 2026 من جامعة المنوفية الأهلية، تخصصت في إنترنت الأشياء (IoT) وتحليل البيانات الضخمة. أبني تطبيقات ويب متكاملة باستخدام MERN Stack. من أعمالي الأخيرة تطبيق لإدارة عيادة أسنان، ومنصة تجارة إلكترونية متعددة المتاجر، ونظام إدارة صيدلية، ولكل منها عرض حي وملاحظات صريحة عما يعمل وما لا يعمل.",
@@ -84,7 +84,7 @@ const AboutMe = () => {
         degree: "كلية علوم الحاسب",
         university: "جامعة المنوفية الأهلية",
         period: "2022 – 2026",
-        location: "البحيرة، مصر",
+        location: "القاهرة، مصر",
         description:
           "خريج علوم الحاسب مع التركيز على إنترنت الأشياء وتحليل البيانات الضخمة، ولدي مهارات عملية في تطوير الويب، وتكامل الأنظمة الذكية، وتصميم الحلول القائمة على البيانات.",
       },
