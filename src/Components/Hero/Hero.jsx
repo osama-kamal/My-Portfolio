@@ -105,7 +105,7 @@ export default function Hero() {
               <i className="fas fa-rocket"></i>
               {t.cta1}
             </a>
-            <a href="/cv.pdf" download="Osama_Kamal_CV.pdf" className="pf-btn-ghost">
+            <a href="/cv.pdf" download="Osama Kamal - Full Stack Developer.pdf" className="pf-btn-ghost">
               <i className="fas fa-file-arrow-down"></i>
               {language === "en" ? "Download CV" : "تحميل السيرة"}
             </a>
